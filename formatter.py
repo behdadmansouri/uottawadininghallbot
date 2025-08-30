@@ -2,15 +2,15 @@ from bs4 import BeautifulSoup
 import requests
 from blacklist import blacklist
 
-def construct_message():
-        elements = fetch_content()
+def construct_message(TARGET_URL):
+        elements = fetch_content(TARGET_URL)
         messages = []
         messages.append(cleaner(elements, pro=False))
         messages.append(cleaner(elements, pro=True))
         return messages
 
-def fetch_content():
-    response = requests.get(URL)
+def fetch_content(TARGET_URL):
+    response = requests.get(TARGET_URL)
     if response.status_code == 200:
         soup = BeautifulSoup(response.text, 'html.parser')
         elements = soup.find_all(class_=CLASS_NAMES)
