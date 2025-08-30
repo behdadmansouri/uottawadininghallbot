@@ -1,0 +1,30 @@
+name: Daily Telegram Bot
+
+on:
+  schedule:
+    - cron: "0 1 * * *"   # Every day at 1:00 AM GMT
+  workflow_dispatch:       # (optional) allow manual runs
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install requests beautifulsoup4 python-telegram-bot
+
+      - name: Run bot
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID_1: ${{ secrets.CHANNEL_ID_1 }}
+          CHANNEL_ID_2: ${{ secrets.CHANNEL_ID_2 }}
+          TARGET_URL: ${{ secrets.TARGET_URL }}
+        run: python bot.py

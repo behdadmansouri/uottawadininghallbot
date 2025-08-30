@@ -1,0 +1,49 @@
+
+blacklist = """
+General Tso Tofu
+Sweet Thai Chili Sauce
+Assorted Sauces
+Garlic cheese bread pizza
+Pepperoni pizza
+Seafood pasta
+Spaghetti and meatballs
+MAC N' CHEESE
+MADE TO ORDER OMELETTES
+Garlic bread
+Bacon, egg, lettuce and tomato on bagel
+Eggs made-to-order
+Sausage patty
+Scrambled eggs
+Bacon, egg, lettuce and tomato on bagel
+Belgian waffles
+Turkey cranberry sausages
+Tartar Sauce
+CREPE BAR
+Beef ravioli
+Cheese cannelloni
+Caesar Salad
+Italian Pasta Salad
+Cornbread
+Mashed potatoes
+Blueberry pancakes
+
+Eggs Benedict (ham)
+Eggs Benedict (spinach)
+Eggs made-to-order and scrambled eggs
+DInner
+CREPE BAR
+Ham
+Turkey Sausage
+uOttawa Griddle (French toast sandwich with egg and cheese)
+PANCAKE BAR
+Sausage Egg and Cheese on English Muffin
+PIZZA DAY
+Chicken pesto pizza
+whole wheat penne in pesto sauce
+Vegetarian pizza
+Spaghetti and homemade meatballs
+Butter chicken
+Vegetarian samosas
+Tartar sauce
+
+""".split('\n')
