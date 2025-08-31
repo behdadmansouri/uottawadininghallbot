@@ -1,6 +1,6 @@
 from bs4 import BeautifulSoup
 import requests
-from blacklist import blacklist
+from config import blacklist, CLASS_NAMES
 
 def construct_message(TARGET_URL):
         elements = fetch_content(TARGET_URL)

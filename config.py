@@ -1,3 +1,4 @@
+CLASS_NAMES = ['headline--4', 'meal-title', 'product-name', 'vegan-icon', 'halal-icon', 'sustainable-icon']
 
 blacklist = """
 General Tso Tofu
