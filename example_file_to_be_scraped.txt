@@ -1,0 +1,477 @@
+<div class="grid tabcontent week-tabcontent show">
+            <div class="rich-text rich-text--small row grid__col-m--4">
+              <div class="categories">
+                <h4 class="headline headline--4">Stations</h4>
+                                  <button class="cat-tab active" data-cat="cat-1" data-week="week_1">
+                    Grill
+                  </button>
+                                  <button class="cat-tab " data-cat="cat-2" data-week="week_1">
+                    World Flavours
+                  </button>
+                                  <button class="cat-tab " data-cat="cat-3" data-week="week_1">
+                    Pure
+                  </button>
+                                  <button class="cat-tab " data-cat="cat-4" data-week="week_1">
+                    Rooted
+                  </button>
+                                  <button class="cat-tab " data-cat="cat-5" data-week="week_1">
+                    Trattoria
+                  </button>
+                                  <button class="cat-tab " data-cat="cat-6" data-week="week_1">
+                    A la minute
+                  </button>
+                              </div>
+            </div>
+            <div class="row grid__col-m--8 cat-container">
+                              <div class="cat-content rich-text rich-text--small show" id="cat-1">
+                  <h4 class="headline headline--4">
+                    Grill
+                  </h4>
+                                                                                                      <h5 class="headline headline--5 meal-title">Breakfast</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Applewood smoked bacon
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Bacon, Egg, Lettuce and Tomato Bagel
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Baked beans
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Coconut cinnamon chia pudding
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Fresh cooked eggs
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Oatmeal
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Potato Puffs
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Scrambled eggs
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Scrambled tofu
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Turkey Cranberry Breakfast Sausage
+                                                             <span class="diet-icon halal-icon"><img src="/modules/custom/uottawa_food_menu/assets/halal.png" alt="Halal"></span>
+
+                                                                                                    </li></ul>
+                                                                                                                              <h5 class="headline headline--5 meal-title">Lunch</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Bacon
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Bacon, Egg, Lettuce and Tomato Bagel
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Diced savoury herbed potatoes
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Fresh cooked eggs
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Scrambled eggs
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Square Belgian waffles
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Turkey Cranberry Breakfast Sausage
+                                                             <span class="diet-icon halal-icon"><img src="/modules/custom/uottawa_food_menu/assets/halal.png" alt="Halal"></span>
+
+                                                                                                    </li></ul>
+                                                                                                                              <h5 class="headline headline--5 meal-title">Dinner</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Baked Sweet Potato Fries
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Battered haddock
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Fresh Steamed Carrots
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                    </li></ul>
+                                                                            </div>
+                              <div class="cat-content rich-text rich-text--small " id="cat-2">
+                  <h4 class="headline headline--4">
+                    World Flavours
+                  </h4>
+                                                                                                      <h5 class="headline headline--5 meal-title">Lunch</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            General Tao chicken
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            General Tso’s tofu
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Sweet and spicy Thai sauce
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Vegetable dumplings
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Vegetable fried rice
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Vegetable guy ding
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                    </li></ul>
+                                                                                                                              <h5 class="headline headline--5 meal-title">Dinner</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Collard greens
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Jamaican Oxtail with Butter Beans
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Jamaican rice and beans
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                    </li></ul>
+                                                                            </div>
+                              <div class="cat-content rich-text rich-text--small " id="cat-3">
+                  <h4 class="headline headline--4">
+                    Pure
+                  </h4>
+                                                                                                      <h5 class="headline headline--5 meal-title">Lunch</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Broccoli Salad
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Mediterranean chopped salad with chickpeas
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Roasted baby carrots with tarragon
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Rotini pasta
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Tofu cacciatore
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                    </li></ul>
+                                                                                                                              <h5 class="headline headline--5 meal-title">Dinner</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Chickpea Salad
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Instant Chop Masala
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+                                                             <span class="diet-icon halal-icon"><img src="/modules/custom/uottawa_food_menu/assets/halal.png" alt="Halal"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Okra Curry
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Red gravy
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+                                                             <span class="diet-icon halal-icon"><img src="/modules/custom/uottawa_food_menu/assets/halal.png" alt="Halal"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Tofu tikka masala
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Turmeric scented rice
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            White pita
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                    </li></ul>
+                                                                            </div>
+                              <div class="cat-content rich-text rich-text--small " id="cat-4">
+                  <h4 class="headline headline--4">
+                    Rooted
+                  </h4>
+                                                                                                      <h5 class="headline headline--5 meal-title">Lunch</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Brown Rice
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Kimchi
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Togarashi Spiced Tuna Tataki with Soy Ginger Aioli
+
+                                                                                                    </li></ul>
+                                                                                                                              <h5 class="headline headline--5 meal-title">Dinner</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Greek Yogurt Dip-Herb and Lemon
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Mint, cucumber and tomato salad
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Moroccan Spiced Chicken
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Mujadara (lentils and rice)
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                    </li></ul>
+                                                                            </div>
+                              <div class="cat-content rich-text rich-text--small " id="cat-5">
+                  <h4 class="headline headline--4">
+                    Trattoria
+                  </h4>
+                                                                                                      <h5 class="headline headline--5 meal-title">Lunch</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Baked Seafood Macaroni
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Garlic Bread
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Spaghetti with meatballs
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Steamed broccoli
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                    </li></ul>
+                                                                                                                              <h5 class="headline headline--5 meal-title">Dinner</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Garlic pizza fingers
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Pepperoni pizza
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Philly cheesesteak pizza
+
+                                                                                                    </li></ul>
+                                                                            </div>
+                              <div class="cat-content rich-text rich-text--small " id="cat-6">
+                  <h4 class="headline headline--4">
+                    A la minute
+                  </h4>
+                                                                                                      <h5 class="headline headline--5 meal-title">Breakfast</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Baby spinach
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Chao non-dairy cheese
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Chopped fresh kale
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Ground Chorizo
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Omelette Station
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Real bacon bits
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Sun-dried tomatoes in oil
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Turkey breast roast
+
+                                                                                                    </li></ul>
+                                                                                                                              <h5 class="headline headline--5 meal-title">Lunch</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Beef strips
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Chicken strips
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Cuban beans and rice
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Shredded aged cheddar cheese
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Vegan mozzarella-style shreds
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                    </li></ul>
+                                                                                                                              <h5 class="headline headline--5 meal-title">Dinner</h5>
+                        <ul class="list-headline">
+                                                   <li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Beef strips
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Chicken strips
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Cuban beans and rice
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Shredded aged cheddar cheese
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+
+                                                                                                       </li><li class="product-name headline headline--5">
+                            <i class="material-icons link__icon global-footer__link-text__icon" aria-hidden="true" data-nosnippet="">keyboard_arrow_right</i>
+                            Vegan mozzarella-style shreds
+                                                             <span class="diet-icon vegetarian-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegetarian.png" alt="Vegetarian"></span>
+                                                             <span class="diet-icon vegan-icon"><img src="/modules/custom/uottawa_food_menu/assets/vegan.png" alt="Vegan"></span>
+
+                                                                                                    </li></ul>
+                                                                            </div>
+                          </div>
+          </div>
