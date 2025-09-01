@@ -20,18 +20,13 @@ async def main():
     menu = parse_menu_from_html(resp.text)    
     
 
-    text = format_station_menu(
-        menu,
-        remove_blacklisted=False,
-        remove_vegetarian=False,
-        meals_to_include="lunch,dinner",
-    )
+    text = format_station_menu(menu)
 
     text_pro = format_station_menu(
         menu,
         remove_blacklisted=True,
         remove_vegetarian=True,
-        meals_to_include="lunch,dinner",
+        meals_to_include="lunch"
     )
 
     await bot.send_message(chat_id=CHANNEL_ID_1, text=text)

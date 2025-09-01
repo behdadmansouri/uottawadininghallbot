@@ -48,4 +48,20 @@ Butter chicken
 Vegetarian samosas
 Tartar sauce
 
-""".strip().splitlines()
+Rooted
+Braised curried cabbage
+Fresh fennel and tomato broth and mussels
+Green Thai Curry Sauce and Mussels
+
+Grill
+potato puffs
+Turkey breakfast sausage
+Breakfast Ham
+Caesar salad
+Horseradish
+
+
+World
+Naan bread, vegetable samosas
+
+""".lower().strip().splitlines()

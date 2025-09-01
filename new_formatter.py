@@ -5,7 +5,7 @@ from config import blacklist
 # -----------------------------
 # Blacklist (one item per line)
 # -----------------------------
-BLACK_SET = {s.strip().lower() for s in blacklist if s.strip()}
+BLACK_SET = {s.strip() for s in blacklist if s.strip()}
 
 # -----------------------------
 # Parsing helpers
@@ -139,7 +139,7 @@ def format_station_menu(
     station_data: Dict[str, Dict[str, List[Dict[str, Any]]]],
     remove_blacklisted: bool = False,
     remove_vegetarian: bool = False,
-    meals_to_include: List[str] | None = None,
+    meals_to_include: List[str] | None = "breakfast,lunch,dinner",
 ) -> str:
     """
     Print in the requested layout, with options to:
@@ -177,7 +177,7 @@ def format_station_menu(
             items = apply_blacklist(items)
             items = apply_vegetarian_filter(items)
 
-            if not items:   # <-- NEW: skip empty stations
+            if not items:   # skip empty stations
                 continue
 
             st_emoji = _station_emoji(station)
@@ -187,7 +187,7 @@ def format_station_menu(
                 meal_lines.append(f"{it['name']}{tag}")
             meal_lines.append("")
 
-        if meal_lines:  # <-- NEW: only print meal if it has stations with items
+        if meal_lines:  # only print meal if it has stations with items
             meal_head = f"# {meal.capitalize()}: {MEAL_EMOJI.get(meal, '')}".rstrip()
             lines.append(meal_head)
             lines.extend(meal_lines)

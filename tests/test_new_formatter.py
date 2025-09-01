@@ -39,8 +39,7 @@ def test_parse_menu_from_full_html():
     text = format_station_menu(
         menu,
         remove_blacklisted=True,
-        remove_vegetarian=True,
-        meals_to_include="lunch,dinner",
+        remove_vegetarian=True
     )
 
     print(text)
