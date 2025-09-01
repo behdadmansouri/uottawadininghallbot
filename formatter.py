@@ -1,6 +1,8 @@
 from bs4 import BeautifulSoup
 import requests
-from config import blacklist, CLASS_NAMES
+from config import blacklist
+
+CLASS_NAMES = ['headline--4', 'meal-title', 'product-name', 'vegan-icon', 'halal-icon', 'sustainable-icon']
 
 def cleaner(elements, pro=False):
     message = ""
@@ -21,7 +23,8 @@ def cleaner(elements, pro=False):
 
         text = element.get_text(strip=True)
         message += "\n"
-        if clas == ['headline', 'headline--4']: message += "\n\n" + emojidesk(text, pro)
+        if clas == ['headline', 'headline--4']:
+            message += "\n\n" + emojidesk(text, pro)
         elif CLASS_NAMES[1] in clas:
             message += emojitime(text, pro)
         elif CLASS_NAMES[2] in clas: message += text[20:]
