@@ -1,3 +1,5 @@
+CLASS_NAMES = ['headline--4', 'meal-title', 'product-name', 'vegan-icon', 'halal-icon', 'sustainable-icon']
+
 blacklist = """
 General Tso Tofu
 Sweet Thai Chili Sauce
@@ -5,6 +7,7 @@ Assorted Sauces
 Garlic cheese bread pizza
 Pepperoni pizza
 Seafood pasta
+Bacon
 Spaghetti and meatballs
 MAC N' CHEESE
 MADE TO ORDER OMELETTES
@@ -45,4 +48,4 @@ Butter chicken
 Vegetarian samosas
 Tartar sauce
 
-""".split('\n')
+""".strip().splitlines()
