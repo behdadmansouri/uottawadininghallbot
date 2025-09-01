@@ -2,7 +2,7 @@ name: Daily Telegram Bot
 
 on:
   schedule:
-    - cron: "0 1 * * *"   # Every day at 1:00 AM GMT
+    - cron: "0 4 * * *"   # Every day at 1:00 AM GMT
   workflow_dispatch:       # (optional) allow manual runs
 
 jobs:
