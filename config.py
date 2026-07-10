@@ -1,67 +1,67 @@
 CLASS_NAMES = ['headline--4', 'meal-title', 'product-name', 'vegan-icon', 'halal-icon', 'sustainable-icon']
 
-blacklist = """
-General Tso Tofu
-Sweet Thai Chili Sauce
-Assorted Sauces
-Garlic cheese bread pizza
-Pepperoni pizza
-Seafood pasta
-Bacon
-Spaghetti and meatballs
-MAC N' CHEESE
-MADE TO ORDER OMELETTES
-Garlic bread
-Bacon, egg, lettuce and tomato on bagel
-Eggs made-to-order
-Sausage patty
-Scrambled eggs
-Bacon, egg, lettuce and tomato on bagel
-Belgian waffles
-Turkey cranberry sausages
-Tartar Sauce
-CREPE BAR
-Beef ravioli
-Cheese cannelloni
-Caesar Salad
-Italian Pasta Salad
-Cornbread
-Mashed potatoes
-Blueberry pancakes
+# Blacklist entries: (item name, meal or None).
+# meal=None means the item is blacklisted for every meal it shows up in.
+# meal="breakfast"/"lunch"/"dinner" scopes the block to that meal only --
+# this matters because weekends serve breakfast-style items (sausage, eggs,
+# pancakes...) during the lunch slot, and those shouldn't be filtered out
+# of "pro" then even though they'd be filtered on a normal weekday breakfast.
+BLACKLIST: list[tuple[str, str | None]] = [
+    # always blacklisted, regardless of meal
+    ("General Tso Tofu", None),
+    ("Sweet Thai Chili Sauce", None),
+    ("Assorted Sauces", None),
+    ("Garlic cheese bread pizza", None),
+    ("Pepperoni pizza", None),
+    ("Seafood pasta", None),
+    ("Spaghetti and meatballs", None),
+    ("MAC N' CHEESE", None),
+    ("Garlic bread", None),
+    ("Tartar Sauce", None),
+    ("Beef ravioli", None),
+    ("Cheese cannelloni", None),
+    ("Caesar Salad", None),
+    ("Italian Pasta Salad", None),
+    ("Cornbread", None),
+    ("Mashed potatoes", None),
+    ("Ham", None),
+    ("PIZZA DAY", None),
+    ("Chicken pesto pizza", None),
+    ("whole wheat penne in pesto sauce", None),
+    ("Vegetarian pizza", None),
+    ("Spaghetti and homemade meatballs", None),
+    ("Butter chicken", None),
+    ("Vegetarian samosas", None),
+    ("Braised curried cabbage", None),
+    ("Fresh fennel and tomato broth and mussels", None),
+    ("Green Thai Curry Sauce and Mussels", None),
+    ("potato puffs", None),
+    ("Horseradish", None),
+    ("Naan bread, vegetable samosas", None),
 
-Eggs Benedict (ham)
-Eggs Benedict (spinach)
-Eggs made-to-order and scrambled eggs
-DInner
-CREPE BAR
-Ham
-Turkey Sausage
-uOttawa Griddle (French toast sandwich with egg and cheese)
-PANCAKE BAR
-Sausage Egg and Cheese on English Muffin
-PIZZA DAY
-Chicken pesto pizza
-whole wheat penne in pesto sauce
-Vegetarian pizza
-Spaghetti and homemade meatballs
-Butter chicken
-Vegetarian samosas
-Tartar sauce
+    # breakfast-only: these show up during the lunch slot on weekend
+    # brunch days and should be allowed to survive filtering there.
+    ("Bacon", "breakfast"),
+    ("MADE TO ORDER OMELETTES", "breakfast"),
+    ("Bacon, egg, lettuce and tomato on bagel", "breakfast"),
+    ("Eggs made-to-order", "breakfast"),
+    ("Sausage patty", "breakfast"),
+    ("Scrambled eggs", "breakfast"),
+    ("Belgian waffles", "breakfast"),
+    ("Turkey cranberry sausages", "breakfast"),
+    ("CREPE BAR", "breakfast"),
+    ("Blueberry pancakes", "breakfast"),
+    ("Eggs Benedict (ham)", "breakfast"),
+    ("Eggs Benedict (spinach)", "breakfast"),
+    ("Eggs made-to-order and scrambled eggs", "breakfast"),
+    ("Turkey Sausage", "breakfast"),
+    ("uOttawa Griddle (French toast sandwich with egg and cheese)", "breakfast"),
+    ("PANCAKE BAR", "breakfast"),
+    ("Sausage Egg and Cheese on English Muffin", "breakfast"),
+    ("Turkey breakfast sausage", "breakfast"),
+    ("Breakfast Ham", "breakfast"),
+]
 
-Rooted
-Braised curried cabbage
-Fresh fennel and tomato broth and mussels
-Green Thai Curry Sauce and Mussels
-
-Grill
-potato puffs
-Turkey breakfast sausage
-Breakfast Ham
-Caesar salad
-Horseradish
-
-
-World
-Naan bread, vegetable samosas
-
-""".lower().strip().splitlines()
+# Kept for backward compatibility with anything still importing the old
+# flat-string name.
+blacklist = BLACKLIST

@@ -5,6 +5,9 @@ on:
     - cron: "0 4 * * *"   # Every day at 1:00 AM GMT
   workflow_dispatch:       # (optional) allow manual runs
 
+permissions:
+  contents: write   # needed to commit history.json back to the repo
+
 jobs:
   run-bot:
     runs-on: ubuntu-latest
@@ -28,3 +31,11 @@ jobs:
           CHANNEL_ID_2: ${{ secrets.CHANNEL_ID_2 }}
           TARGET_URL: ${{ secrets.TARGET_URL }}
         run: python bot.py
+
+      - name: Commit updated item history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add history.json
+          git diff --staged --quiet || git commit -m "Update item history [skip ci]"
+          git push
