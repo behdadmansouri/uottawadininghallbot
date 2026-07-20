@@ -43,6 +43,7 @@ async def main():
     if special_items:
         special_note = "\n\n✨ New/rare today: " + ", ".join(special_items)
         text += special_note
+        text_pro += special_note
 
     text = _clip_to_telegram_limit(text)
     text_pro = _clip_to_telegram_limit(text_pro)

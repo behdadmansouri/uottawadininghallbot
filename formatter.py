@@ -143,11 +143,21 @@ def format_station_menu(
             if compact:
                 item_strs = []
                 for it in items:
-                    tag_str = _tag_emoji(it.get("tags", []))
-                    item_strs.append(f"{it['name']} {tag_str}".strip())
-                meal_lines.append(f"{st_emoji} {', '.join(item_strs)}".strip())
+                    tags = it.get("tags", [])
+                    tag_str = _tag_emoji(tags)
+                    
+                    name = it["name"]
+                    # If the item has a Halal tag (☪️), remove "(Halal)" from the name
+                    if "halal" in (t.lower() for t in tags):
+                        name = name.replace("(Halal)", "").replace("(halal)", "").strip()
+                        
+                    item_strs.append(f"{name} {tag_str}".strip())
+                
+                # Include the station name so users know what the emojis mean
+                prefix = f"{st_emoji} {station}:" if st_emoji else f"{station}:"
+                meal_lines.append(f"{prefix} {', '.join(item_strs)}".strip())
             else:
-                meal_lines.append(f"## {station}: {st_emoji}".rstrip())
+                meal_lines.append(f"{station} {st_emoji}".rstrip())
                 for it in items:
                     tag_str = _tag_emoji(it.get("tags", []))
                     tag = f" {tag_str}" if tag_str else ""
@@ -155,8 +165,14 @@ def format_station_menu(
                 meal_lines.append("")
 
         if meal_lines:  # only print meal if it has stations with items
-            meal_head = f"# {meal.capitalize()}: {MEAL_EMOJI.get(meal, '')}".rstrip()
-            lines.append(meal_head)
+            if compact:
+                meal_head = MEAL_EMOJI.get(meal, "")
+            else:
+                meal_head = f"{meal.capitalize()} {MEAL_EMOJI.get(meal, '')}".rstrip()
+            
+            if meal_head:
+                lines.append(meal_head)
+
             lines.extend(meal_lines)
             lines.append("")  # gap between meals
 

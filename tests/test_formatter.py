@@ -24,14 +24,12 @@ def test_station_print_order_matches_requested_order(monkeypatch):
         "A la minute": {"lunch": [_item("Omelette")]},
     }
     text = format_station_menu(menu, meals_to_include="lunch")
-    stations_in_output = [
-        line.split(":")[0].removeprefix("## ").strip()
-        for line in text.splitlines()
-        if line.startswith("## ")
-    ]
+    all_stations = ["Grill", "Rooted", "World Flavours", "Trattoria", "A la minute", "Pure"]
     expected_named = ["Grill", "Rooted", "World Flavours", "Trattoria", "A la minute"]
     # unlisted stations (Pure) come after the explicitly ordered ones
-    assert stations_in_output == expected_named + ["Pure"]
+    expected_order = expected_named + ["Pure"]
+    stations_in_output = sorted(all_stations, key=lambda s: text.index(s))
+    assert stations_in_output == expected_order
 
 
 def test_global_blacklist_removes_item_regardless_of_meal(monkeypatch):
@@ -80,10 +78,10 @@ def test_compact_mode_is_one_line_per_station(monkeypatch):
 
     menu = {"Grill": {"lunch": [_item("Burger"), _item("Hot Dog")]}}
     text = format_station_menu(menu, meals_to_include="lunch", compact=True)
-    body_lines = [l for l in text.splitlines() if l and not l.startswith("#")]
+    body_lines = [l for l in text.splitlines() if l and l != formatter.MEAL_EMOJI["lunch"]]
     assert len(body_lines) == 1
     assert "Burger, Hot Dog" in body_lines[0]
-    assert "##" not in text  # no station-name header in compact mode
+    assert "Grill" in text  # station-name text is now included in compact mode
 
 
 def test_full_message_from_real_fixture_stays_under_telegram_limit():
@@ -104,4 +102,5 @@ def test_pro_message_from_real_fixture_has_no_duplicates_and_fits():
         compact=True,
     )
     assert len(text_pro) < TELEGRAM_MAX_LEN
-    assert "Dinner" in text_pro  # regression test for the dinner-missing bug
+    # regression test for the dinner-missing bug (compact mode is emoji-only, no "Dinner" text)
+    assert formatter.MEAL_EMOJI["dinner"] in text_pro
