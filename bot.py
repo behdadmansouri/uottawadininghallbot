@@ -256,11 +256,26 @@ def main(dry_run: bool, day: datetime.date, delete_after: int = 0, force_overvie
     print("success")
 
 
+def check_access() -> None:
+    """Token valid and both channels reachable as admin, without posting."""
+    me = _api("getMe", {})
+    for chat_id in (CHANNEL_ID_1, CHANNEL_ID_2):
+        chat = _api("getChat", {"chat_id": chat_id})
+        member = _api("getChatMember", {"chat_id": chat_id, "user_id": me["id"]})
+        print(f"@{me['username']} in {chat.get('title')}: {member['status']}")
+        if member["status"] != "administrator" or not member.get("can_post_messages", True):
+            raise RuntimeError(f"bot can't post in {chat.get('title')}")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="print instead of sending; history.json untouched")
     ap.add_argument("--date", type=datetime.date.fromisoformat, help="menu day (default: upcoming day in Ottawa)")
     ap.add_argument("--delete-after", type=int, default=0, help="test post: send for real, delete after N seconds")
     ap.add_argument("--force-overview", action="store_true", help="include the two-week overview on any day")
+    ap.add_argument("--check", action="store_true", help="verify token and channel access, post nothing")
     args = ap.parse_args()
+    if args.check:
+        check_access()
+        raise SystemExit(0)
     main(args.dry_run, args.date or menu_date(), args.delete_after, args.force_overview)

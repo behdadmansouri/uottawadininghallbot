@@ -10,6 +10,10 @@ on:
       test_delete_after:
         description: "Test post: delete the messages after this many seconds (empty = real run)"
         default: ""
+      check_only:
+        description: "Only verify the token and channel access; post nothing"
+        type: boolean
+        default: false
       force_overview:
         description: "Include the two-week overview even if it's not Monday"
         type: boolean
@@ -42,19 +46,21 @@ jobs:
           TARGET_URL: ${{ secrets.TARGET_URL }}
           DELETE_AFTER: ${{ inputs.test_delete_after }}
           FORCE_OVERVIEW: ${{ inputs.force_overview }}
+          CHECK_ONLY: ${{ inputs.check_only }}
         run: |
           args=()
+          if [ "$CHECK_ONLY" = "true" ]; then args+=(--check); fi
           if [ -n "$DELETE_AFTER" ]; then args+=(--delete-after "$DELETE_AFTER"); fi
           if [ "$FORCE_OVERVIEW" = "true" ]; then args+=(--force-overview); fi
           python bot.py "${args[@]}"
 
       - name: Refresh published menus for the next three weeks
-        if: ${{ !inputs.test_delete_after }}
+        if: ${{ !inputs.test_delete_after && !inputs.check_only }}
         # uOttawa edits future menus, so refetch them daily for the site.
         run: python backfill.py --start "$(date +%F)" --end "$(date -d '+21 days' +%F)" --force
 
       - name: Commit updated item history and site data
-        if: ${{ !inputs.test_delete_after }}
+        if: ${{ !inputs.test_delete_after && !inputs.check_only }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -65,7 +71,7 @@ jobs:
 
   deploy-site:
     needs: run-bot
-    if: ${{ !inputs.test_delete_after }}
+    if: ${{ !inputs.test_delete_after && !inputs.check_only }}
     uses: ./.github/workflows/site.yml
     permissions:
       contents: read
