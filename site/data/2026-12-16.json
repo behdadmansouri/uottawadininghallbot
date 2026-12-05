@@ -1,0 +1,586 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Buttermilk Pancakes",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Easy Carve Baked Ham",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Eggs Benedict",
+    "tags": []
+   },
+   {
+    "name": "Eggs Florentine",
+    "tags": []
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Home fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Scrambled tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Turkey cranberry breakfast sausage",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "Baked sweet potato fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "European potato salad",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh side garden salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Golden fried onion rings",
+    "tags": []
+   },
+   {
+    "name": "Grilled cheese sandwich",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "P.E.I. mixed vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Gourmet hot dog bar",
+    "tags": []
+   },
+   {
+    "name": "All beef hot dog",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Bean Salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Coleslaw Vinaigrette",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh-cut french fries",
+    "tags": []
+   },
+   {
+    "name": "Hot dog bun",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "House made adobo chili",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Jumbo veggie hot dog",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "Basmati rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chana Masala",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chicken vindaloo",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Mini Vegetable Samosas",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Naan Bread with Raita Sauce",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Gingered beef w/ peppers, orange ginger sauce",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Lemon ginger shrimp & bok choy",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Udon noodles with mixed vegetables",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Cumin and parsley roasted potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Moroccan couscous salad",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Quinoa tabbouleh salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable tagine",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Veggie meatballs in tomato sauce with olives",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Risotto",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted seasonal vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Caesar salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Chicken Picatta",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Kale and Parsley Salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "White dinner rolls",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ]
+ },
+ "Rooted": {
+  "lunch": [
+   {
+    "name": "Garlic Bread Baguette",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Mussels in Fennel and Tomato Broth with Crumbled Feta",
+    "tags": []
+   },
+   {
+    "name": "Rice Pilaf",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Barbecue chicken",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Barley Risotto",
+    "tags": []
+   },
+   {
+    "name": "California mixed vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Trattoria": {
+  "lunch": [
+   {
+    "name": "Beef lasagna",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Lasagna verde with pesto, spinach and chicken",
+    "tags": []
+   },
+   {
+    "name": "Mini garlic breadstick",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Roasted Zucchini",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Beef, tomato and macaroni casserole",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Focaccia bread",
+    "tags": [
+     "halal",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Green beans with garlic and rosemary",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted Root Vegetable Marinara Sauce with Fettuccini",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "À la minute": {
+  "breakfast": [
+   {
+    "name": "Baby spinach",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chopped fresh kale",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Omelette station",
+    "tags": []
+   },
+   {
+    "name": "Real bacon bits",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sliced Deli Turkey",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "*Build your own burger station",
+    "tags": []
+   },
+   {
+    "name": "Bacon",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Beef Burger Patty",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Chao non-dairy cheese",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Cooked breaded chicken burger",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Hamburger bun made without gluten",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Pulled pork",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Sesame hamburger bun",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan burger patty",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Build your own burger station",
+    "tags": []
+   },
+   {
+    "name": "Bacon",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Beef Burger Patty",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Chao non-dairy cheese",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Cooked breaded chicken burger",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Hamburger bun made without gluten",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Pulled pork",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Sesame hamburger bun",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan burger patty",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

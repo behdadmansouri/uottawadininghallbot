@@ -1,0 +1,686 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Cheese croissant",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pork breakfast sausage",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Potato puffs",
+    "tags": []
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Scrambled tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Turkey, pear and brie breakfast sausage",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Waffles",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "Beer Battered Fish",
+    "tags": []
+   },
+   {
+    "name": "Green Peas",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Lemon wedge",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Mint, cucumber and tomato salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sweet potato fries",
+    "tags": []
+   },
+   {
+    "name": "Tartar sauce",
+    "tags": [
+     "dairy-free"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Baked meatloaf",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Bean Salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Brown gravy",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Dill pickles, sliced",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh steamed carrots",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pickled Vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted Red Potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Steamed broccoli",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "Basmati rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hunan beef with peppers and asparagus",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Vegetable dumplings",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Vegetable stir-fry",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Brown basmati rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Butter chicken",
+    "tags": [
+     "gluten-free",
+     "halal",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Chana masala",
+    "tags": [
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Mini Vegetable Samosas",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Chickpea salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Ratatouille",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tofu cacciatore",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tri-colour vegetable spaghetti with sun-dried tomatoes, spinach and zucchini",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Caesar salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Focaccia with Bruschetta Topping",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Garden salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Plant-based meatballs in barbecue sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Quinoa tabbouleh salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted parsnips",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan sweet potato mash",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Warm Corn and Tomato Salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Rooted": {
+  "lunch": [
+   {
+    "name": "Maple Dijon roasted baby red potatoes",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Orange glazed pork shoulder",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Roasted carrots",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Turnip Noodle Bowl with Asian Glazed Salmon",
+    "tags": []
+   }
+  ]
+ },
+ "Trattoria": {
+  "lunch": [
+   {
+    "name": "*Pizza bar",
+    "tags": []
+   },
+   {
+    "name": "Chicken pesto with mushroom pizza",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Pepperoni pizza",
+    "tags": []
+   },
+   {
+    "name": "Vegetarian pizza",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Focaccia bread",
+    "tags": [
+     "halal",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Mixed grilled vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Penne with Lentil Marinara Sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Spaghetti with meatballs",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   }
+  ]
+ },
+ "À la minute": {
+  "breakfast": [
+   {
+    "name": "Baby spinach",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Breakfast ham",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Chopped fresh kale",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Omelette station",
+    "tags": []
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sliced Deli Turkey",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "*Build your own stir fry",
+    "tags": []
+   },
+   {
+    "name": "Beef strips",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Chicken strips",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Chopped Garlic",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fluffy rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh grated ginger root",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh julienne-sliced carrots",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Golden Dragon soya sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hoisin sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Seasoned tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sesame oil",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shanghai noodles",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sliced fresh Nappa cabbage",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sliced fresh celery",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sliced fresh mushrooms",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sliced red onions",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sriracha hot sauce",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Build your own stir fry",
+    "tags": []
+   },
+   {
+    "name": "Beef strips",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Chicken strips",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Chopped Garlic",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fluffy rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh grated ginger root",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh julienne-sliced carrots",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Golden Dragon soya sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hoisin sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Seasoned tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sesame oil",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shanghai noodles",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sliced fresh Nappa cabbage",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sliced fresh celery",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sliced fresh mushrooms",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sliced red onions",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sriracha hot sauce",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

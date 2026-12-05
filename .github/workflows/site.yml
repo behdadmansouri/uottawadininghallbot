@@ -1,0 +1,47 @@
+name: Site
+
+on:
+  workflow_call:      # from the daily bot run, after it commits new data
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [site_build.py, site_src/**, formatter.py, config.py]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Checkout repo (main, with the data just committed)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Build site
+        run: |
+          pip install -r requirements.txt
+          python site_build.py --out _site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

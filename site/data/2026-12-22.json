@@ -1,0 +1,592 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Applewood smoked bacon",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "French Toast",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Potato puffs",
+    "tags": []
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Scrambled tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Swiss cheese and ham croissant",
+    "tags": []
+   },
+   {
+    "name": "Turkey, pear and brie breakfast sausage",
+    "tags": [
+     "halal"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "*Build your own poutine",
+    "tags": []
+   },
+   {
+    "name": "Beef gravy",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Cheese curds, white cheddar",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh-cut french fries",
+    "tags": []
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Smoky barbecue pulled pork",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Taco beef mixture",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Three-bean and vegetable chili",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Roasted cauliflower and broccoli",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Spiced sweet potato",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Turkey à la king",
+    "tags": []
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "Fresh chopped cilantro",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Red Thai shrimp",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Sticky rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Thai curry tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Barbecued side ribs, honey garlic",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Braised bok choy",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fried rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Corn and black bean salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Guacamole",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Medium salsa",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Refried beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Spanish red rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan enchilada baked casserole",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan sour cream",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Basmati rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Cucumber avocado salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Gyoza kimchi dumplings",
+    "tags": [
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Olive, tomato and red onion salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Steamed seasonal vegetables with herbs",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tofu stir-fry with garlic sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Rooted": {
+  "lunch": [
+   {
+    "name": "*Taco Bowl",
+    "tags": []
+   },
+   {
+    "name": "Carne Asada Taco Bowl",
+    "tags": []
+   },
+   {
+    "name": "Taco Bowl Chili Lime Tilapia",
+    "tags": []
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Beef brisket",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Cornbread",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Green Peas",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted sweet potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Trattoria": {
+  "lunch": [
+   {
+    "name": "Garden salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Italian Buns",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Spicy Sausage Penne Pasta",
+    "tags": []
+   },
+   {
+    "name": "Vegetarian Bean Pasta",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Creamy tri-colour vegetable spaghetti with chicken",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Focaccia bread",
+    "tags": [
+     "halal",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Honey roasted root vegetables",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Penne pasta tossed with marinara",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "À la minute": {
+  "breakfast": [
+   {
+    "name": "Baby spinach",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Breakfast ham",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Chopped fresh kale",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Omelette station",
+    "tags": []
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sliced Deli Turkey",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "*Build your own ramen",
+    "tags": []
+   },
+   {
+    "name": "Beef pho broth",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Cooked shrimp for poke bowls",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Diced chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Hard or soft cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Ramen broth",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Ramen noodles",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Rice vermicelli noodles",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Steamed pork belly",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Build your own ramen",
+    "tags": []
+   },
+   {
+    "name": "Beef pho broth",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Cooked shrimp for poke bowls",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Diced chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Hard or soft cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Ramen broth",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Ramen noodles",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Rice vermicelli noodles",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Steamed pork belly",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

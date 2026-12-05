@@ -42,6 +42,9 @@ def _li_tags(li) -> list[str]:
     norm = {
         "gluten free": "gluten-free", "gluten-free": "gluten-free",
         "dairy free": "dairy-free",   "dairy-free": "dairy-free",
+        # uOttawa's wording since fall 2026
+        "made without gluten": "gluten-free",
+        "made without dairy": "dairy-free",
         "contains nuts": "contains-nuts",
         "nut free": "nut-free",
     }

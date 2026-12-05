@@ -1,0 +1,664 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Cheese croissant",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Home fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pancakes with maple syrup",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Pork breakfast sausage",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Scrambled tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Turkey cranberry breakfast sausage",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "Coleslaw",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Mini brioche bun",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Roasted broccoli",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sliced pickled jalapeño peppers",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Smoky barbecue pulled pork",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Spicy curly fries",
+    "tags": [
+     "spicy"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Build your own taco",
+    "tags": []
+   },
+   {
+    "name": "Corn Taco Shell, 5\"",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Corn and black bean salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Flour tortilla wrap",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Red Cabbage Cilantro Slaw",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Spanish red rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Taco ground beef",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Taco ground chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Taco ground veggie “beef”",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "*Shawarma bar",
+    "tags": []
+   },
+   {
+    "name": "Beef strips",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Chicken strips",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Falafel balls",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hummus",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oven-roasted potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shawarma rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "White pita",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Basmati rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Dal tadka",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Lamb curry",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Naan",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Roasted curried vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Yogurt mint dressing",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Cucumber mint salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Dal and Spinach Curry with Coconut Milk",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Lemon pepper rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Mango chutney",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Steamed vegetable medley",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Summer lentil salad",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Vegan Butter \"Chicken\"",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Vegan flatbread bar",
+    "tags": []
+   },
+   {
+    "name": "Creamy mushroom and fresh basil flatbread pizza",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Italian-style bean salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Caesar salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Mexican fiesta flatbread pizza",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan cheese flatbread pizza",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Rooted": {
+  "lunch": [
+   {
+    "name": "Jamaican jerk chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Jamaican rice and beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sweet potato mash",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Mashed potatoes",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Roasted butternut squash",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sautéed mushrooms",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Smoked turkey breast",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Turkey gravy",
+    "tags": []
+   }
+  ]
+ },
+ "Trattoria": {
+  "lunch": [
+   {
+    "name": "Focaccia bread",
+    "tags": [
+     "halal",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Lasagna verde with pesto, spinach and chicken",
+    "tags": []
+   },
+   {
+    "name": "Linguine with roasted red peppers",
+    "tags": []
+   },
+   {
+    "name": "Roasted Lemon Scented Eggplant",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Barley risotto with fennel and olives",
+    "tags": []
+   },
+   {
+    "name": "Garlic bread",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Italian-style roasted pork shoulder",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Mashed turnip",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "À la minute": {
+  "breakfast": [
+   {
+    "name": "Baby spinach",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chopped fresh kale",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Omelette station",
+    "tags": []
+   },
+   {
+    "name": "Real bacon bits",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sliced Deli Turkey",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "*Build your own stir fry",
+    "tags": []
+   },
+   {
+    "name": "Beef strips",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Diced chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Fluffy rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hoisin sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sesame oil",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shanghai noodles",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sriracha hot sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Build your own stir fry",
+    "tags": []
+   },
+   {
+    "name": "Beef strips",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Diced chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Fluffy rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hoisin sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sesame oil",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shanghai noodles",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sriracha hot sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

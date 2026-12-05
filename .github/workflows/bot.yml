@@ -2,8 +2,18 @@ name: Daily Telegram Bot
 
 on:
   schedule:
-    - cron: "0 4 * * *"   # Every day at 1:00 AM GMT
-  workflow_dispatch:       # (optional) allow manual runs
+    # 04:17 UTC = 23:17 EST / 00:17 EDT. Off the hour on purpose: GitHub
+    # delays or drops top-of-the-hour schedules under load (Dec 2 2026 had no run).
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+    inputs:
+      test_delete_after:
+        description: "Test post: delete the messages after this many seconds (empty = real run)"
+        default: ""
+      force_overview:
+        description: "Include the two-week overview even if it's not Monday"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # needed to commit history.json back to the repo
@@ -13,16 +23,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: pip
 
       - name: Install dependencies
-        run: |
-          pip install requests beautifulsoup4 python-telegram-bot
+        run: pip install -r requirements.txt
 
       - name: Run bot
         env:
@@ -30,12 +40,34 @@ jobs:
           CHANNEL_ID_1: ${{ secrets.CHANNEL_ID_1 }}
           CHANNEL_ID_2: ${{ secrets.CHANNEL_ID_2 }}
           TARGET_URL: ${{ secrets.TARGET_URL }}
-        run: python bot.py
+          DELETE_AFTER: ${{ inputs.test_delete_after }}
+          FORCE_OVERVIEW: ${{ inputs.force_overview }}
+        run: |
+          args=()
+          if [ -n "$DELETE_AFTER" ]; then args+=(--delete-after "$DELETE_AFTER"); fi
+          if [ "$FORCE_OVERVIEW" = "true" ]; then args+=(--force-overview); fi
+          python bot.py "${args[@]}"
 
-      - name: Commit updated item history
+      - name: Refresh published menus for the next three weeks
+        if: ${{ !inputs.test_delete_after }}
+        # uOttawa edits future menus, so refetch them daily for the site.
+        run: python backfill.py --start "$(date +%F)" --end "$(date -d '+21 days' +%F)" --force
+
+      - name: Commit updated item history and site data
+        if: ${{ !inputs.test_delete_after }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add history.json
+          mkdir -p site/data
+          git add history.json status.json site/data
           git diff --staged --quiet || git commit -m "Update item history [skip ci]"
           git push
+
+  deploy-site:
+    needs: run-bot
+    if: ${{ !inputs.test_delete_after }}
+    uses: ./.github/workflows/site.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

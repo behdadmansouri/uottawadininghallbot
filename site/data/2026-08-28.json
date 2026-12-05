@@ -1,0 +1,679 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Bacon, egg, lettuce and tomato bagel",
+    "tags": []
+   },
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "French Toast",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Home fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pork sausage patty",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Scrambled tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Turkey, pear and brie breakfast sausage",
+    "tags": [
+     "halal"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "Brown gravy",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "California mixed vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Lentil shepherd’s pie with sweet potato",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Mixed bean salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pasta salad",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Shepherd's pie",
+    "tags": [
+     "halal"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Wing Night",
+    "tags": []
+   },
+   {
+    "name": "Barbecue chicken wings",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Buffalo wings",
+    "tags": [
+     "dairy-free",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Honey garlic chicken wings",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Savoury herbed potato wedges",
+    "tags": []
+   },
+   {
+    "name": "Veggies with deluxe dip",
+    "tags": [
+     "gluten-free"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "Crispy baked tofu",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Korean pork",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Sautéed bok choy",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable fried rice",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Chicken paella",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "French baguette",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Grilled autumn vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Spanish garden paella",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Garden salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hearts of palm salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Herbed roasted garlic potato wedges",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Mac and no-cheese sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted carrots",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Philly veggie cheese steak sandwich",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Baby greens salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Focaccia bread",
+    "tags": [
+     "halal",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Gluten Free Penne with Lentil Marinara Sauce",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Grilled Broccoli with Roasted Garlic and Chilies",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Spinach delight lasagna",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Caesar salad",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Rooted": {
+  "lunch": [
+   {
+    "name": "Grilled salmon",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Pineapple salsa",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted parsnips",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Spiced quinoa",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Barbecue pork back ribs",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Creamy coleslaw",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Roasted sweet potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Warm Corn and Tomato Salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Trattoria": {
+  "lunch": [
+   {
+    "name": "Cheesy garlic bread",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fettucini with Halal Bolognese Sauce",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Sautéed zucchini",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Stromboli bar",
+    "tags": []
+   },
+   {
+    "name": "Balsamic grilled vegetable stromboli",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Greek chicken stromboli",
+    "tags": []
+   },
+   {
+    "name": "Marinara sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Meat lovers’ stromboli",
+    "tags": []
+   },
+   {
+    "name": "Ranch dressing",
+    "tags": [
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Shawarma garlic sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "À la minute": {
+  "breakfast": [
+   {
+    "name": "Baby spinach",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chopped fresh kale",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Omelette station",
+    "tags": []
+   },
+   {
+    "name": "Real bacon bits",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sliced Deli Turkey",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "*Pizza bar",
+    "tags": []
+   },
+   {
+    "name": "Deli ham, pre-sliced",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Diced chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Diced fresh red onions",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Diced green peppers",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Gluten-free pizza dough",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Herbed tomato sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pineapple tidbits",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pizza Sheeted Dough for Panzarotti",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Real bacon bits",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Shredded mozzarella cheese",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sliced black olives",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sliced fresh mushrooms",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sliced pepperoni",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Pizza bar",
+    "tags": []
+   },
+   {
+    "name": "Deli ham, pre-sliced",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Diced chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Diced fresh red onions",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Diced green peppers",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Gluten-free pizza dough",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Herbed tomato sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pineapple tidbits",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pizza Sheeted Dough for Panzarotti",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Real bacon bits",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Shredded mozzarella cheese",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sliced black olives",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sliced fresh mushrooms",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sliced pepperoni",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

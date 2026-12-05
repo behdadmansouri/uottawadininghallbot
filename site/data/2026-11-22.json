@@ -1,0 +1,586 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Bacon",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Cheese croissant",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Crepes",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Potato puffs",
+    "tags": []
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Turkey, pear and brie breakfast sausage",
+    "tags": [
+     "halal"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "Bacon",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Cheese croissant",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Deluxe fruit salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Potato puffs",
+    "tags": []
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Turkey, pear and brie breakfast sausage",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Waffles",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Western omelette",
+    "tags": []
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Build your own burger",
+    "tags": []
+   },
+   {
+    "name": "Beef Burger Patty",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Chipotle mayo",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Cooked breaded chicken burger",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Fresh-cut french fries",
+    "tags": []
+   },
+   {
+    "name": "Horseradish mayo",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Sesame hamburger bun",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan burger patty",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "Donair",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Halifax Traditional Donair Sauce",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Oven-roasted potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sautéed peppers and red onions",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Warm Greek pita bread",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Aloo gobhi",
+    "tags": [
+     "gluten-free",
+     "halal",
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Brown rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chicken tikka masala",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Indian-style stir-fried vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Naan",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Fluffy rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Three-bean and vegetable chili",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Buffalo chicken wrap",
+    "tags": []
+   },
+   {
+    "name": "Vegan Roasted Yukon and Sweet Potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Antipasto salad, vegan",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Mixed bean salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted mushrooms",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Rustic kale and chickpea penne with blistered grape tomatoes",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Stuffed Bell Peppers",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Rooted": {
+  "lunch": [
+   {
+    "name": "Farro risotto",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted autumn vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted haddock with lemon dill aioli",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "White dinner rolls",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Cod Provençal",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Roasted broccoli",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Savoury quinoa pilaf",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Trattoria": {
+  "lunch": [
+   {
+    "name": "Caesar Salad",
+    "tags": []
+   },
+   {
+    "name": "Classic mac and cheese",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Kickin' buffalo mac and cheese with chicken",
+    "tags": [
+     "halal",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Pesto mac and cheese",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Garlic bread",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Italian-style roasted pork shoulder",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Mixed grilled vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Wild rice",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "À la minute": {
+  "breakfast": [
+   {
+    "name": "Baby spinach",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Breakfast ham",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Chopped fresh kale",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Omelette station",
+    "tags": []
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Sliced Deli Turkey",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "*Build your own nachos",
+    "tags": []
+   },
+   {
+    "name": "Mexican tofu crumble",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Nacho chips",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Taco ground beef",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Taco ground chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Build your own nachos",
+    "tags": []
+   },
+   {
+    "name": "Mexican tofu crumble",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Nacho chips",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Taco ground beef",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Taco ground chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

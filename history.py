@@ -9,7 +9,7 @@ GitHub Actions workflow commits back to the repo after each run.
 import json
 import datetime
 from pathlib import Path
-from typing import Dict, List, Any
+from typing import Callable, Dict, List, Any, Optional
 
 DEFAULT_DAYS_THRESHOLD = 21
 
@@ -36,6 +36,7 @@ def find_special_items(
     history: Dict[str, str],
     today: datetime.date,
     days_threshold: int = DEFAULT_DAYS_THRESHOLD,
+    is_banned: Optional[Callable[[str, str], bool]] = None,
 ) -> List[str]:
     """
     Return the sorted list of distinct item names in `menu` that haven't
@@ -45,18 +46,24 @@ def find_special_items(
 
     On a cold start (empty history), nothing is flagged as special --
     there's nothing to compare against yet, so this just seeds the file.
+
+    `is_banned(name, meal)`: optional predicate (the formatter's blacklist
+    check). Banned items are still recorded as seen, but never flagged as
+    special -- they're sides, and the whole point of the note is mains.
     """
     is_cold_start = not history
     special = set()
     seen_today = set()
 
     for meals in menu.values():
-        for items in meals.values():
+        for meal, items in meals.items():
             for it in items:
                 name = it["name"]
                 key = name.strip().lower()
                 seen_today.add(key)
                 if is_cold_start:
+                    continue
+                if is_banned is not None and is_banned(name, meal):
                     continue
                 last_seen = history.get(key)
                 if last_seen is None:

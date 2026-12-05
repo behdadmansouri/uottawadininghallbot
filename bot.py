@@ -1,70 +1,266 @@
-import requests
-from bs4 import BeautifulSoup
-from telegram import Bot
-from parser import parse_menu_from_html
-from formatter import format_station_menu
-from history import load_history, save_history, find_special_items
+"""
+Daily run: fetch the dining hall menu, post it to both channels.
+Mondays also get the next two weeks first (each day an expandable,
+collapsed quote).
+
+Manual test: python bot.py --dry-run [--date 2026-12-07]
+"""
 import argparse
-import asyncio
 import datetime
+import json
 import os
+import time
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import requests
+
+from parser import parse_menu_from_html
+from formatter import format_station_menu, is_blacklisted, STATION_EMOJI, TAG_EMOJI, _station_key
+from history import load_history, save_history, find_special_items
 
 # Load from GitHub Secrets (more secure than hardcoding)
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 CHANNEL_ID_1 = os.getenv("CHANNEL_ID_1")
 CHANNEL_ID_2 = os.getenv("CHANNEL_ID_2")
-TARGET_URL = os.getenv("TARGET_URL")
+TARGET_URL = os.getenv("TARGET_URL") or "https://www.uottawa.ca/campus-life/eat-campus/dining-hall/menu"
 HISTORY_FILE = os.getenv("HISTORY_FILE", "history.json")
+STATUS_FILE = Path("status.json")  # read by the owner's watcher (ops/menu_watch.sh)
+SITE_DATA = Path("site/data")
 
-async def main():
-    bot = Bot(token=BOT_TOKEN)
+TELEGRAM_MAX_LEN = 4096
+OTTAWA = ZoneInfo("America/Toronto")
 
-    resp = requests.get(TARGET_URL, timeout=20)
+FULL = dict()
+PRO = dict(
+    remove_blacklisted=True,
+    remove_vegetarian=True,
+    meat_only=True,
+    meals_to_include="lunch,dinner",
+    compact=True,
+    pro_marks=True,
+)
+
+
+def menu_date(now: datetime.datetime | None = None) -> datetime.date:
+    """The day the run is for. Cron fires around midnight Ottawa time
+    (23:17 EST / 00:17 EDT); +3h lands on the upcoming day either way, and
+    a run GitHub delays by hours still picks the same day."""
+    now = now or datetime.datetime.now(OTTAWA)
+    return (now.astimezone(OTTAWA) + datetime.timedelta(hours=3)).date()
+
+
+def fetch_menu(session: requests.Session, day: datetime.date):
+    resp = session.get(TARGET_URL, params={"menu-date": day.isoformat()}, timeout=20)
     resp.raise_for_status()
     menu = parse_menu_from_html(resp.text)
+    check_page(resp.text, menu, day)
+    return menu
 
-    text = format_station_menu(menu)
 
-    text_pro = format_station_menu(
-        menu,
-        remove_blacklisted=True,
-        remove_vegetarian=True,
-        meals_to_include="lunch,dinner",
-        compact=True,
-    )
+class PageChanged(RuntimeError):
+    """uOttawa changed the page so the scraper no longer understands it."""
+
+
+WARNINGS: list[str] = []
+
+
+def check_page(html_text: str, menu: dict, day: datetime.date) -> None:
+    """A closed day (holiday, break) still has the date picker and parses
+    to nothing; a redesign loses the picker, or keeps item markup the
+    parser no longer reads. Renamed stations and new tag wording don't
+    break anything, they just lose their emoji, so they only warn."""
+    if 'name="menu-date"' not in html_text:
+        raise PageChanged(f"{day}: the menu page has no date picker any more")
+    if not menu and "product-name" in html_text:
+        raise PageChanged(f"{day}: page lists items but the parser found none")
+    known_stations = set(STATION_EMOJI) | {"pure"}
+    for station, meals in menu.items():
+        if _station_key(station) not in known_stations:
+            WARNINGS.append(f"new station name {station!r} ({day})")
+        for items in meals.values():
+            for it in items:
+                for tag in it["tags"]:
+                    if tag not in TAG_EMOJI:
+                        WARNINGS.append(f"new diet tag {tag!r} ({day})")
+
+
+def write_status(day: datetime.date) -> None:
+    """Warnings for the watcher; a failed or missing run it sees on its own."""
+    STATUS_FILE.write_text(json.dumps({
+        "menu_date": day.isoformat(),
+        "warnings": sorted(set(WARNINGS)),
+    }, indent=1) + "\n", encoding="utf-8")
+
+
+def overview_days(day: datetime.date) -> list[datetime.date]:
+    """Mondays: the next two weeks (uOttawa publishes ~2.5 weeks ahead)."""
+    if day.weekday() == 0:
+        return [day + datetime.timedelta(days=i) for i in range(14)]
+    return []
+
+
+def by_week(days: list[datetime.date]) -> list[list[datetime.date]]:
+    """Group days by their Monday, so each week gets its own message."""
+    weeks: dict[datetime.date, list[datetime.date]] = {}
+    for d in days:
+        weeks.setdefault(d - datetime.timedelta(days=d.weekday()), []).append(d)
+    return list(weeks.values())
+
+
+def tg_len(text: str) -> int:
+    """Telegram measures length in UTF-16 units: most emoji count 2.
+    Markup tags are counted too, which errs on the safe side."""
+    return len(text.encode("utf-16-le")) // 2
+
+
+def pack(blocks: list[str], sep: str = "\n", limit: int = TELEGRAM_MAX_LEN) -> list[str]:
+    """Greedily join blocks (each balanced HTML) into as few messages as fit
+    Telegram's length limit. A single block over the limit loses its last
+    lines, never a closing tag."""
+    out: list[str] = []
+    cur = ""
+    for block in blocks:
+        if tg_len(block) > limit:
+            block = _cut_lines(block, limit)
+        joined = f"{cur}{sep}{block}" if cur else block
+        if tg_len(joined) <= limit:
+            cur = joined
+        else:
+            out.append(cur)
+            cur = block
+    if cur:
+        out.append(cur)
+    return out
+
+
+def _cut_lines(text: str, limit: int) -> str:
+    marker = "\n…(truncated)"
+    closing = "</blockquote>" if text.endswith("</blockquote>") else ""
+    lines = text.splitlines()
+    while lines and tg_len("\n".join(lines) + marker + closing) > limit:
+        lines.pop()
+    return "\n".join(lines) + marker + closing
+
+
+def overview_blocks(menus: list[tuple[datetime.date, dict]], opts: dict, new_by_day: dict) -> list[str]:
+    blocks = []
+    for day, menu in menus:
+        # Breakfast barely changes day to day; leaving it out keeps the
+        # main channel's week at ~4 messages instead of 7.
+        body = format_station_menu(menu, **{
+            **opts, "compact": True, "meals_to_include": "lunch,dinner",
+            "bar_titles_only": opts is FULL,
+            "new_items": new_by_day.get(day, ()),
+        })
+        if not body:
+            continue
+        head = f"<b>{day.strftime('%a %b')} {day.day}</b>"
+        blocks.append(f"<blockquote expandable>{head}\n{body}</blockquote>")
+    return blocks
+
+
+def _api(method: str, payload: dict) -> dict:
+    resp = requests.post(f"https://api.telegram.org/bot{BOT_TOKEN}/{method}", json=payload, timeout=20)
+    if not resp.ok:  # fail the job loudly instead of a green run with no post
+        raise RuntimeError(f"Telegram {method} {resp.status_code}: {resp.text}")
+    return resp.json()["result"]
+
+
+def send(chat_id: str, text: str) -> int:
+    result = _api("sendMessage", {
+        "chat_id": chat_id,
+        "text": text,
+        "parse_mode": "HTML",
+        "link_preview_options": {"is_disabled": True},
+    })
+    return result["message_id"]
+
+
+def delete(chat_id: str, message_id: int) -> None:
+    _api("deleteMessage", {"chat_id": chat_id, "message_id": message_id})
+
+
+def save_site_data(menus: list[tuple[datetime.date, dict]]) -> None:
+    """One JSON file per day for the GitHub Pages site and its archive."""
+    SITE_DATA.mkdir(parents=True, exist_ok=True)
+    for day, menu in menus:
+        if menu:
+            (SITE_DATA / f"{day.isoformat()}.json").write_text(
+                json.dumps(menu, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def main(dry_run: bool, day: datetime.date, delete_after: int = 0, force_overview: bool = False) -> None:
+    """delete_after > 0 is a test post: sent for real, deleted after that
+    many seconds, and history.json / site data left untouched."""
+    test = dry_run or delete_after > 0
+    session = requests.Session()
+    menu = fetch_menu(session, day)
 
     # Anomaly alert: flag items not seen in a while so the channel isn't
     # spammed daily with the same rotating menu. Cold start (no history
     # file yet) just seeds the file and alerts nothing.
     history = load_history(HISTORY_FILE)
-    special_items = find_special_items(menu, history, datetime.date.today())
-    save_history(HISTORY_FILE, history)
+    special_items = find_special_items(menu, history, day, is_banned=is_blacklisted)
 
-    if special_items:
-        special_note = "\n\n✨ New/rare today: " + ", ".join(special_items)
-        text += special_note
-        text_pro += special_note
+    days = overview_days(day)
+    if force_overview and not days:
+        days = [d for d in overview_days(day - datetime.timedelta(days=day.weekday())) if d >= day]
+    week = [(d, menu if d == day else fetch_menu(session, d)) for d in days]
 
-    text = _clip_to_telegram_limit(text)
-    text_pro = _clip_to_telegram_limit(text_pro)
+    # ✨ in the overview too: replay the coming days against a copy of the
+    # history, so a dish counts as new only on its first day back.
+    future = dict(history)
+    new_by_day = {day: special_items}
+    for d, m in week:
+        if d > day:
+            new_by_day[d] = find_special_items(m, future, d, is_banned=is_blacklisted)
 
-    await bot.send_message(chat_id=CHANNEL_ID_1, text=text)
-    await bot.send_message(chat_id=CHANNEL_ID_2, text=text_pro)
+    if not test:
+        save_history(HISTORY_FILE, history)
+        save_site_data([(day, menu)] + week)
+
+    sent: list[tuple[str, int]] = []
+    for chat_id, opts in ((CHANNEL_ID_1, FULL), (CHANNEL_ID_2, PRO)):
+        messages = []
+        menus = dict(week)
+        for days_of_week in by_week([d for d, _ in week]):
+            quotes = overview_blocks([(d, menus[d]) for d in days_of_week], opts, new_by_day)
+            if quotes:
+                monday = days_of_week[0] - datetime.timedelta(days=days_of_week[0].weekday())
+                head = f"🗓️ <b>Week of {monday.strftime('%b')} {monday.day}</b>"
+                messages += pack([head] + quotes)
+
+        text = format_station_menu(menu, **opts, new_items=special_items if opts is PRO else ())
+        if special_items and opts is FULL:
+            text += "\n\n✨ New/rare today: " + ", ".join(special_items)
+        if text:
+            messages += pack(text.split("\n\n"), sep="\n\n")
+
+        for msg in messages:
+            if dry_run:
+                print(f"----- to {'pro' if opts is PRO else 'main'} ({tg_len(msg)} units)\n{msg}")
+            else:
+                sent.append((chat_id, send(chat_id, msg)))
+
+    if WARNINGS:
+        print("WARNING: page changed, posts still went out:\n" + "\n".join(sorted(set(WARNINGS))))
+    if not test:
+        write_status(day)
+
+    if delete_after and sent:
+        print(f"sent {len(sent)} test messages; deleting in {delete_after}s")
+        time.sleep(delete_after)
+        for chat_id, message_id in sent:
+            delete(chat_id, message_id)
     print("success")
 
 
-TELEGRAM_MAX_LEN = 4096
-
-
-def _clip_to_telegram_limit(text: str, limit: int = TELEGRAM_MAX_LEN) -> str:
-    """Telegram rejects messages over 4096 chars outright. Trim with a
-    visible marker rather than let send_message() fail silently in a cron job."""
-    if len(text) <= limit:
-        return text
-    marker = "\n…(truncated)"
-    return text[: limit - len(marker)] + marker
-    
-
 if __name__ == "__main__":
-    asyncio.run(main())
-
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true", help="print instead of sending; history.json untouched")
+    ap.add_argument("--date", type=datetime.date.fromisoformat, help="menu day (default: upcoming day in Ottawa)")
+    ap.add_argument("--delete-after", type=int, default=0, help="test post: send for real, delete after N seconds")
+    ap.add_argument("--force-overview", action="store_true", help="include the two-week overview on any day")
+    args = ap.parse_args()
+    main(args.dry_run, args.date or menu_date(), args.delete_after, args.force_overview)

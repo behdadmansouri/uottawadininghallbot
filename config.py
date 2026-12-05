@@ -7,34 +7,36 @@ CLASS_NAMES = ['headline--4', 'meal-title', 'product-name', 'vegan-icon', 'halal
 # pancakes...) during the lunch slot, and those shouldn't be filtered out
 # of "pro" then even though they'd be filtered on a normal weekday breakfast.
 BLACKLIST: list[tuple[str, str | None]] = [
-    # always blacklisted, regardless of meal
+    # The pro channel keeps only meat/fish dishes (formatter.is_meat), so
+    # this list holds just what that check lets through but isn't a dish:
+    # toppings and bases inside build-your-own bars. Real meat dishes never
+    # go here (butter chicken did once, by mistake). Sides and sauces stay
+    # listed only so they never count as "new/rare" in the main channel.
+    ("Real bacon bits", None),
+    ("Sliced pepperoni", None),
+    ("Deli ham, pre-sliced", None),
+    ("Sliced Deli Turkey", None),
+    ("Beef pho broth", None),
+    ("Ham", None),
+
+    # sides and sauces (novelty note only)
     ("General Tso Tofu", None),
     ("Sweet Thai Chili Sauce", None),
     ("Assorted Sauces", None),
     ("Garlic cheese bread pizza", None),
-    ("Pepperoni pizza", None),
-    ("Seafood pasta", None),
-    ("Spaghetti and meatballs", None),
     ("MAC N' CHEESE", None),
     ("Garlic bread", None),
     ("Tartar Sauce", None),
-    ("Beef ravioli", None),
     ("Cheese cannelloni", None),
     ("Caesar Salad", None),
     ("Italian Pasta Salad", None),
     ("Cornbread", None),
     ("Mashed potatoes", None),
-    ("Ham", None),
     ("PIZZA DAY", None),
-    ("Chicken pesto pizza", None),
     ("whole wheat penne in pesto sauce", None),
     ("Vegetarian pizza", None),
-    ("Spaghetti and homemade meatballs", None),
-    ("Butter chicken", None),
     ("Vegetarian samosas", None),
     ("Braised curried cabbage", None),
-    ("Fresh fennel and tomato broth and mussels", None),
-    ("Green Thai Curry Sauce and Mussels", None),
     ("potato puffs", None),
     ("Horseradish", None),
     ("Naan bread, vegetable samosas", None),
