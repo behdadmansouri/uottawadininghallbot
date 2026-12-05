@@ -461,7 +461,9 @@ def main(argv=None) -> int:
     ap.add_argument("--data", default="site/data", type=Path)
     ap.add_argument("--out", default="_site", type=Path)
     ap.add_argument("--today", type=dt.date.fromisoformat,
-                    default=dt.datetime.now(TIMEZONE).date())
+                    # built around midnight Ottawa by the nightly run, so +3h
+                    # lands on the day the page is for (same rule as bot.menu_date)
+                    default=(dt.datetime.now(TIMEZONE) + dt.timedelta(hours=3)).date())
     args = ap.parse_args(argv)
     info = build(args.data, args.out, args.today)
     print(f"built {info['days']} days into {info['out']}")
