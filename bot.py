@@ -25,7 +25,7 @@ CHANNEL_ID_1 = os.getenv("CHANNEL_ID_1")
 CHANNEL_ID_2 = os.getenv("CHANNEL_ID_2")
 TARGET_URL = os.getenv("TARGET_URL") or "https://www.uottawa.ca/campus-life/eat-campus/dining-hall/menu"
 HISTORY_FILE = os.getenv("HISTORY_FILE", "history.json")
-STATUS_FILE = Path("status.json")  # read by the owner's watcher (ops/menu_watch.sh)
+STATUS_FILE = Path("status.json")  # read by the owner's daily watcher
 SITE_DATA = Path("site/data")
 
 TELEGRAM_MAX_LEN = 4096
