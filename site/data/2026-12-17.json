@@ -77,44 +77,32 @@
   ],
   "lunch": [
    {
-    "name": "*Chicken Wing Bar",
-    "tags": []
-   },
-   {
-    "name": "Barbecue chicken wings",
-    "tags": [
-     "dairy-free"
-    ]
-   },
-   {
-    "name": "Buffalo wings",
-    "tags": [
-     "dairy-free",
-     "spicy"
-    ]
-   },
-   {
-    "name": "Crudite Vegetables",
+    "name": "Fresh Steamed Green Beans and Julienne Carrots",
     "tags": [
      "gluten-free",
      "vegan"
     ]
    },
    {
-    "name": "Honey garlic chicken wings",
+    "name": "Herb Roasted Turkey Breast",
     "tags": [
-     "dairy-free"
-    ]
-   },
-   {
-    "name": "Ranch dressing",
-    "tags": [
+     "dairy-free",
      "gluten-free"
     ]
    },
    {
-    "name": "Savoury herbed potato wedges",
-    "tags": []
+    "name": "Mashed potatoes",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Turkey Gravy Vegan GF",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
    }
   ],
   "dinner": [
@@ -190,61 +178,29 @@
   ],
   "dinner": [
    {
-    "name": "*Shawarma bar",
-    "tags": []
-   },
-   {
-    "name": "Chicken strips",
-    "tags": [
-     "dairy-free",
-     "gluten-free",
-     "halal"
-    ]
-   },
-   {
-    "name": "Fajita beef strips",
-    "tags": [
-     "dairy-free",
-     "gluten-free"
-    ]
-   },
-   {
-    "name": "Falafel balls",
+    "name": "Applesauce",
     "tags": [
      "gluten-free",
      "vegan"
     ]
    },
    {
-    "name": "Hummus",
+    "name": "French onion soup roasted pork tenderloin",
     "tags": [
-     "vegan"
+     "dairy-free"
     ]
    },
    {
-    "name": "Oven-roasted potatoes",
+    "name": "Herbed roasted potatoes",
     "tags": [
      "gluten-free",
      "vegan"
     ]
    },
    {
-    "name": "Shawarma garlic sauce",
+    "name": "Steamed broccoli",
     "tags": [
      "gluten-free",
-     "vegan"
-    ]
-   },
-   {
-    "name": "Shawarma rice",
-    "tags": [
-     "gluten-free",
-     "vegan"
-    ]
-   },
-   {
-    "name": "White pita",
-    "tags": [
      "vegan"
     ]
    }
