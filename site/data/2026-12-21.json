@@ -185,53 +185,39 @@
  "World Flavours": {
   "lunch": [
    {
-    "name": "*Shawarma bar",
-    "tags": []
+    "name": "Basmati rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
    },
    {
-    "name": "Beef strips",
+    "name": "Maharaja paneer",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Mini Vegetable Samosas",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Naan",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Red Curry Coconut Shrimp",
     "tags": [
      "dairy-free",
-     "halal"
+     "gluten-free"
     ]
    },
    {
-    "name": "Chicken strips",
-    "tags": [
-     "dairy-free",
-     "gluten-free",
-     "halal"
-    ]
-   },
-   {
-    "name": "Falafel balls",
-    "tags": [
-     "gluten-free",
-     "vegan"
-    ]
-   },
-   {
-    "name": "Hummus",
-    "tags": [
-     "vegan"
-    ]
-   },
-   {
-    "name": "Oven-roasted potatoes",
-    "tags": [
-     "gluten-free",
-     "vegan"
-    ]
-   },
-   {
-    "name": "Shawarma rice",
-    "tags": [
-     "gluten-free",
-     "vegan"
-    ]
-   },
-   {
-    "name": "White pita",
+    "name": "Spiced eggplant and chickpeas",
     "tags": [
      "vegan"
     ]
