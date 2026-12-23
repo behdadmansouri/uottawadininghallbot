@@ -9,3 +9,4 @@ venv/
 .DS_Store
 # GitHub Pages build output
 _site/
+story.jpg
