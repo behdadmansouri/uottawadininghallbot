@@ -473,7 +473,10 @@ def build(data_dir: Path, out: Path, today: dt.date) -> dict:
         from story_image import KINDS, save_story  # imports this module, so not at the top
 
         for kind in KINDS:
-            save_story(days, today, kind, out / "story" / f"{today.isoformat()}-{kind}.jpg")
+            try:
+                save_story(days, today, kind, out / "story" / f"{today.isoformat()}-{kind}.jpg")
+            except Exception as e:  # a picture is not worth today's website
+                print(f"::warning::no {kind} story picture for {today}: {e!r}")
     return {"days": len(days), "out": str(out)}
 
 

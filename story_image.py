@@ -122,7 +122,7 @@ def new_dishes(days: dict, day: dt.date) -> set:
     seen = {}
     for d in sorted(d for d in days if d < day):
         find_special_items(days[d], seen, d)
-    return {n.strip().lower() for n in find_special_items(days[day], seen, day)}
+    return {n.strip().lower() for n in find_special_items(days[day], seen, day, open_days=days)}
 
 
 def story_meals(menu: dict, kind: str = "general") -> list:

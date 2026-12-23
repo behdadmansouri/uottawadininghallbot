@@ -9,7 +9,7 @@ GitHub Actions workflow commits back to the repo after each run.
 import json
 import datetime
 from pathlib import Path
-from typing import Callable, Dict, List, Any, Optional
+from typing import Callable, Dict, Iterable, List, Any, Optional
 
 DEFAULT_DAYS_THRESHOLD = 21
 
@@ -37,6 +37,7 @@ def find_special_items(
     today: datetime.date,
     days_threshold: int = DEFAULT_DAYS_THRESHOLD,
     is_banned: Optional[Callable[[str, str], bool]] = None,
+    open_days: Optional[Iterable[datetime.date]] = None,
 ) -> List[str]:
     """
     Return the sorted list of distinct item names in `menu` that haven't
@@ -50,8 +51,18 @@ def find_special_items(
     `is_banned(name, meal)`: optional predicate (the formatter's blacklist
     check). Banned items are still recorded as seen, but never flagged as
     special -- they're sides, and the whole point of the note is mains.
+
+    `open_days`: days the hall served. When given, only those count towards
+    the threshold; otherwise every dish is "new" after the winter break.
     """
     is_cold_start = not history
+    served = None if open_days is None else {d for d in open_days if d < today} | {today}
+
+    def days_since(last: datetime.date) -> int:
+        if served is None:
+            return (today - last).days
+        return sum(last < d for d in served)
+
     special = set()
     seen_today = set()
 
@@ -74,7 +85,7 @@ def find_special_items(
                 except ValueError:
                     special.add(name)
                     continue
-                if (today - last_date).days > days_threshold:
+                if days_since(last_date) > days_threshold:
                     special.add(name)
 
     for key in seen_today:

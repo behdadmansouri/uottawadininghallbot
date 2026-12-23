@@ -27,8 +27,7 @@ STALE_FILE = "stale.json"
 
 
 def fetch_menu(day: dt.date, session: requests.Session) -> dict:
-    r = fetch.get(session, MENU_URL, {"menu-date": day.isoformat()})
-    return parse_menu_from_html(r.text)
+    return parse_menu_from_html(fetch.menu_page(session, MENU_URL, day))
 
 
 def write_day(menu: dict, day: dt.date, out: Path) -> Path:
@@ -64,7 +63,7 @@ def main(argv=None) -> int:
     session = requests.Session()
     session.headers["User-Agent"] = USER_AGENT
     written = skipped = 0
-    fresh, failed, in_a_row = [], [], 0
+    fresh, failed, gone, in_a_row, loaded = [], [], [], 0, 0
     day = args.start
     first = True
     while day <= args.end:
@@ -88,19 +87,23 @@ def main(argv=None) -> int:
                 break
         else:
             in_a_row = 0
-            fresh.append(day)
+            loaded += 1
             if any(items for meals in menu.values() for items in meals.values()):
                 write_day(menu, day, args.out)
+                fresh.append(day)
                 written += 1
                 print(f"{day} ok ({len(menu)} stations)")
             else:
+                # A menu published earlier and now gone: keep it, with the note
+                # that sends people to the official page.
+                (gone if path.exists() else fresh).append(day)
                 skipped += 1
                 print(f"{day} empty, skipped")
         day += dt.timedelta(days=1)
     print(f"written={written} empty={skipped} failed={len(failed)}")
-    mark_stale(args.out, stale=failed, fresh=fresh)
+    mark_stale(args.out, stale=failed + gone, fresh=fresh)
     # A page or two missing is normal weather; nothing at all is worth a red run.
-    return 1 if failed and not fresh else 0
+    return 1 if failed and not loaded else 0
 
 
 if __name__ == "__main__":

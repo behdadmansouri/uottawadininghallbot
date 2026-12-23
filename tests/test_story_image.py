@@ -118,7 +118,7 @@ def test_new_means_not_served_for_three_weeks():
 
     days = {
         DAY - dt.timedelta(days=30): menu("Beef stew", "Old fish"),
-        DAY - dt.timedelta(days=5): menu("Beef stew"),
+        **{DAY - dt.timedelta(days=n): menu("Beef stew") for n in range(1, 30)},
         DAY: menu("Beef stew", "Old fish", "Duck"),
         DAY + dt.timedelta(days=1): menu("Lamb"),
     }

@@ -21,6 +21,7 @@ from outbox import Outbox, Refused
 from parser import parse_menu_from_html
 from formatter import format_station_menu, is_blacklisted, STATION_EMOJI, TAG_EMOJI, _station_key
 from history import load_history, save_history, find_special_items
+from site_build import load_days
 
 # Load from GitHub Secrets (more secure than hardcoding)
 BOT_TOKEN = os.getenv("BOT_TOKEN")
@@ -33,6 +34,7 @@ SITE_DATA = Path("site/data")
 OUTBOX_FILE = Path("posted.json")  # what went out today, so a rerun continues
 
 TELEGRAM_MAX_LEN = 4096
+SECOND_LOOK_S = 60
 OTTAWA = ZoneInfo("America/Toronto")
 
 FULL = dict()
@@ -55,9 +57,34 @@ def menu_date(now: datetime.datetime | None = None) -> datetime.date:
 
 
 def fetch_menu(session: requests.Session, day: datetime.date):
-    resp = fetch.get(session, TARGET_URL, {"menu-date": day.isoformat()})
-    menu = parse_menu_from_html(resp.text)
-    check_page(resp.text, menu, day)
+    text = fetch.menu_page(session, TARGET_URL, day)
+    menu = parse_menu_from_html(text)
+    check_page(text, menu, day)
+    return menu
+
+
+def meals_of(menu: dict) -> set:
+    return {meal for meals in menu.values() for meal, items in meals.items() if items}
+
+
+def saved_menu(day: datetime.date) -> dict:
+    path = SITE_DATA / f"{day.isoformat()}.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def fetch_today(session: requests.Session, day: datetime.date) -> dict:
+    """A meal that was on the page on an earlier night and is gone now may be
+    a glitch: look twice, then believe the page and tell the owner."""
+    menu = fetch_menu(session, day)
+    gone = meals_of(saved_menu(day)) - meals_of(menu)
+    if gone:
+        print(f"{day}: no {', '.join(sorted(gone))} on the page any more, looking again in {SECOND_LOOK_S}s")
+        time.sleep(SECOND_LOOK_S)
+        menu = fetch_menu(session, day)
+        gone = meals_of(saved_menu(day)) - meals_of(menu)
+        if gone:
+            WARNINGS.append(f"{day}: {', '.join(sorted(gone))} disappeared from the menu page"
+                            + ("" if menu else ", so nothing was posted for that day"))
     return menu
 
 
@@ -67,10 +94,10 @@ def fetch_coming_day(session: requests.Session, day: datetime.date) -> dict:
     try:
         return fetch_menu(session, day)
     except requests.RequestException as e:
-        saved = SITE_DATA / f"{day.isoformat()}.json"
+        saved = saved_menu(day)
         print(f"overview: {day} would not load ({e}), "
-              + ("used the copy saved earlier" if saved.exists() else "left out"))
-        return json.loads(saved.read_text(encoding="utf-8")) if saved.exists() else {}
+              + ("used the copy saved earlier" if saved else "left out"))
+        return saved
 
 
 class PageChanged(RuntimeError):
@@ -209,26 +236,33 @@ def save_site_data(menus: list[tuple[datetime.date, dict]]) -> None:
                 json.dumps(menu, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def main(dry_run: bool, day: datetime.date, delete_after: int = 0, force_overview: bool = False) -> None:
-    """delete_after > 0 is a test post: sent for real, deleted after that
+def main(dry_run: bool, day: datetime.date, delete_after: int = 0, force_overview: bool = False,
+         prepare: bool = False) -> None:
+    """prepare: only write today's messages to posted.json, so the workflow can
+    save them to GitHub before anything is sent; the next call sends them.
+    delete_after > 0 is a test post: sent for real, deleted after that
     many seconds, and history.json / site data left untouched."""
     test = dry_run or delete_after > 0
     outbox = Outbox(OUTBOX_FILE, _api, {"main": CHANNEL_ID_1, "pro": CHANNEL_ID_2})
     # Forcing the overview on a finished day is a deliberate second post.
     if not test and outbox.has_plan(day) and not (force_overview and outbox.finished()):
+        if prepare:
+            print(f"{day} is already planned")
+            return
         print(f"continuing {day}: {outbox.flush()} message(s) were left")
         WARNINGS.extend(outbox.state["warnings"])
         write_status(day)
         return
 
     session = requests.Session()
-    menu = fetch_menu(session, day)
+    menu = fetch_today(session, day)
 
     # Anomaly alert: flag items not seen in a while so the channel isn't
     # spammed daily with the same rotating menu. Cold start (no history
     # file yet) just seeds the file and alerts nothing.
     history = load_history(HISTORY_FILE)
-    special_items = find_special_items(menu, history, day, is_banned=is_blacklisted)
+    open_days = set(load_days(SITE_DATA))
+    special_items = find_special_items(menu, history, day, is_banned=is_blacklisted, open_days=open_days)
 
     days = overview_days(day)
     if force_overview and not days:
@@ -237,11 +271,12 @@ def main(dry_run: bool, day: datetime.date, delete_after: int = 0, force_overvie
 
     # ✨ in the overview too: replay the coming days against a copy of the
     # history, so a dish counts as new only on its first day back.
+    open_days |= {d for d, m in week if m}
     future = dict(history)
     new_by_day = {day: special_items}
     for d, m in week:
         if d > day:
-            new_by_day[d] = find_special_items(m, future, d, is_banned=is_blacklisted)
+            new_by_day[d] = find_special_items(m, future, d, is_banned=is_blacklisted, open_days=open_days)
 
     planned: dict[str, list[str]] = {}
     for name, opts in (("main", FULL), ("pro", PRO)):
@@ -276,7 +311,8 @@ def main(dry_run: bool, day: datetime.date, delete_after: int = 0, force_overvie
         save_history(HISTORY_FILE, history)
         save_site_data([(day, menu)])
         mark_stale(SITE_DATA, fresh=[day])
-        outbox.flush()
+        if not prepare:
+            outbox.flush()
 
     if WARNINGS:
         print("WARNING: page changed, posts still went out:\n" + "\n".join(sorted(set(WARNINGS))))
@@ -309,8 +345,9 @@ if __name__ == "__main__":
     ap.add_argument("--delete-after", type=int, default=0, help="test post: send for real, delete after N seconds")
     ap.add_argument("--force-overview", action="store_true", help="include the two-week overview on any day")
     ap.add_argument("--check", action="store_true", help="verify token and channel access, post nothing")
+    ap.add_argument("--prepare", action="store_true", help="write today's messages to posted.json, send nothing")
     args = ap.parse_args()
     if args.check:
         check_access()
         raise SystemExit(0)
-    main(args.dry_run, args.date or menu_date(), args.delete_after, args.force_overview)
+    main(args.dry_run, args.date or menu_date(), args.delete_after, args.force_overview, args.prepare)

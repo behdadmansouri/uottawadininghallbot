@@ -25,6 +25,11 @@ permissions:
 jobs:
   run-bot:
     runs-on: ubuntu-latest
+    # One at a time: a second run waits, then sees in posted.json what is out.
+    # A check posts nothing, so it neither waits nor takes the waiting place.
+    concurrency:
+      group: ${{ inputs.check_only && format('check-{0}', github.run_id) || 'daily-bot' }}
+      cancel-in-progress: false
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -61,12 +66,24 @@ jobs:
             exit
           fi
           # posted.json makes a second go safe: it continues, never repeats.
+          # It goes to GitHub before the first send, so that even a runner
+          # that dies halfway leaves the list for the next one.
+          post() {
+            python bot.py --prepare "${args[@]}" || return 1
+            .github/save.sh || [ "$1" = last ] || return 1
+            python bot.py "${args[@]}"
+          }
           for wait in 120 600; do
-            python bot.py "${args[@]}" && exit 0
+            post && exit 0
             echo "::warning::bot.py failed, trying again in ${wait}s"
             sleep "$wait"
           done
-          python bot.py "${args[@]}"
+          post last
+
+      - name: Save what was posted
+        # Also when the run was cancelled: those messages are out.
+        if: ${{ always() && !inputs.test_delete_after && !inputs.check_only }}
+        run: .github/save.sh
 
       - name: Refresh published menus for the next three weeks
         if: ${{ !cancelled() && !inputs.test_delete_after && !inputs.check_only }}
@@ -75,14 +92,7 @@ jobs:
 
       - name: Commit updated item history and site data
         if: ${{ !cancelled() && !inputs.test_delete_after && !inputs.check_only }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          mkdir -p site/data
-          git add history.json status.json site/data
-          if [ -f posted.json ]; then git add posted.json; fi
-          git diff --staged --quiet || git commit -m "Update item history [skip ci]"
-          git push
+        run: .github/save.sh
 
   deploy-site:
     needs: run-bot
