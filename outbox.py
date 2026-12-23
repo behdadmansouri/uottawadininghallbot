@@ -12,9 +12,14 @@ message ids in a channel only go up, so the lost one can only sit just after
 the last id we know. Editing that message into the text it already has changes
 nothing and says whether it exists: "message is not modified" means delivered.
 
+A runner that dies takes its posted.json along. So the workflow also saves the
+list to GitHub before the first send, each chat noting which run last worked on
+it. A different run finding an unfinished list checks the channel before sending.
+
 posted.json is public: channels are "main" and "pro", never their ids.
 """
 import json
+import os
 import time
 from pathlib import Path
 
@@ -42,11 +47,13 @@ class Outbox:
     """`api(method, payload)` returns Telegram's result, raises Refused when
     Telegram says no, and lets requests' exceptions through."""
 
-    def __init__(self, path, api, chat_ids: dict, sleep=time.sleep):
+    def __init__(self, path, api, chat_ids: dict, sleep=time.sleep, run: str | None = None):
         self.path = Path(path)
         self.api = api
         self.chat_ids = chat_ids
         self.sleep = sleep
+        self.run = run if run is not None else (
+            f"{os.getenv('GITHUB_RUN_ID', '')}-{os.getenv('GITHUB_RUN_ATTEMPT', '')}")
         self.state = {"date": "", "warnings": [], "chats": {}}
         if self.path.exists():
             self.state = json.loads(self.path.read_text(encoding="utf-8"))
@@ -58,7 +65,14 @@ class Outbox:
 
     # -- the day's list -----------------------------------------------------
     def has_plan(self, day) -> bool:
-        return self.state["date"] == day.isoformat()
+        """An empty list from another run doesn't count: the menu may have been
+        published since, and a rerun must be able to post it."""
+        return self.state["date"] == day.isoformat() and (
+            self.state.get("run") == self.run or any(c["messages"] for c in self.state["chats"].values()))
+
+    def _may_be_ahead(self, chat: dict) -> bool:
+        """Could the channel hold more than the list says?"""
+        return chat["pending"] or chat.get("run", self.run) != self.run
 
     def finished(self) -> bool:
         return all(c["sent"] == len(c["messages"]) for c in self.state["chats"].values())
@@ -69,14 +83,15 @@ class Outbox:
         after it are only safe to probe if none of them is ours."""
         old = self.state["chats"]
         for name, chat in old.items():
-            if chat.get("pending"):
-                try:
-                    self._settle(name, chat)
-                except Unsure as e:
-                    print(f"WARNING: {e}")
-        self.state = {"date": day.isoformat(), "warnings": warnings, "chats": {
+            try:
+                while chat["sent"] < len(chat["messages"]) and self._may_be_ahead(chat):
+                    if not self._settle(name, chat):
+                        break
+            except Unsure as e:
+                print(f"WARNING: {e}")
+        self.state = {"date": day.isoformat(), "run": self.run, "warnings": warnings, "chats": {
             name: {"last_id": old.get(name, {}).get("last_id"), "sent": 0, "pending": False,
-                   "messages": texts}
+                   "run": self.run, "messages": texts}
             for name, texts in messages.items()
         }}
         self._save()
@@ -84,12 +99,21 @@ class Outbox:
     # -- sending ------------------------------------------------------------
     def flush(self) -> int:
         """Post whatever is left; returns how many went out now."""
-        count = 0
+        count, failures = 0, []
         for name, chat in self.state["chats"].items():
-            while chat["sent"] < len(chat["messages"]):
-                if not (chat["pending"] and self._settle(name, chat)):
+            try:
+                while chat["sent"] < len(chat["messages"]):
+                    if self._may_be_ahead(chat) and self._settle(name, chat):
+                        continue
+                    chat["run"] = self.run  # from here on this run knows it all
                     self._send(name, chat)
-                count += 1
+                    count += 1
+            except RuntimeError as e:
+                failures.append(e)  # the other channel still gets its menu
+        if failures:
+            for e in failures[1:]:
+                print(f"also failed: {e}")
+            raise failures[0]
         return count
 
     def _done(self, chat: dict, message_id: int) -> None:
