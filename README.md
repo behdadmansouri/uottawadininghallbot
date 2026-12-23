@@ -20,6 +20,6 @@ A GitHub Actions cron (`.github/workflows/bot.yml`, 04:17 UTC) fetches the page 
 pip install -r requirements.txt pytest
 python bot.py --dry-run --date 2026-12-07   # print both channels' posts, send nothing
 python site_build.py --out _site            # build the website
-python story_image.py --date 2026-12-07     # the day as a 1080x1920 picture (story.jpg)
+python story_image.py --date 2026-12-07     # the day as a 1080x1920 picture (story.jpg); --kind pro for the short one
 pytest tests/
 ```

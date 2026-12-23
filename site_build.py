@@ -470,9 +470,10 @@ def build(data_dir: Path, out: Path, today: dt.date) -> dict:
     write(out / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}sitemap.xml\n")
     write(out / "llms.txt", build_llms_txt(days, today))
     if today in days:
-        from story_image import save_story  # imports this module, so not at the top
+        from story_image import KINDS, save_story  # imports this module, so not at the top
 
-        save_story(today, days[today], out / "story" / f"{today.isoformat()}.jpg")
+        for kind in KINDS:
+            save_story(days, today, kind, out / "story" / f"{today.isoformat()}-{kind}.jpg")
     return {"days": len(days), "out": str(out)}
 
 
