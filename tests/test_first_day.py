@@ -133,7 +133,10 @@ def test_half_a_page_is_fetched_again_not_posted(night, monkeypatch, cut):
     night.pages[REOPENS] = [whole[:int(len(whole) * cut)], whole]
     run(monkeypatch)
     assert_posted_once(night.tg)
-    assert "Dinner" in "".join(night.tg.texts("A"))
+    # Compare whole menus: half a page still has a lunch and a dinner in it.
+    menu = bot.parse_menu_from_html(whole)
+    assert json.loads(Path(f"site/data/{REOPENS}.json").read_text()) == menu
+    assert bot.format_station_menu(menu) in "\n\n".join(night.tg.texts("A"))
 
 
 def test_a_connection_cut_mid_page_is_retried(night, monkeypatch):
