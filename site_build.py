@@ -453,6 +453,10 @@ def build(data_dir: Path, out: Path, today: dt.date) -> dict:
     write(out / "sitemap.xml", build_sitemap(days))
     write(out / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}sitemap.xml\n")
     write(out / "llms.txt", build_llms_txt(days, today))
+    if today in days:
+        from story_image import save_story  # imports this module, so not at the top
+
+        save_story(today, days[today], out / "story" / f"{today.isoformat()}.jpg")
     return {"days": len(days), "out": str(out)}
 
 
