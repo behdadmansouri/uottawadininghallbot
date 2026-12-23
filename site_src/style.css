@@ -34,3 +34,4 @@ input[type=search]{width:100%;font-size:1.1rem;padding:.6rem .75rem;border:1px s
 .results li{background:var(--card);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .8rem;margin:.5rem 0}
 .results details{margin-top:.25rem;font-size:.9rem}
 footer{max-width:46rem;margin:0 auto;padding:1rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+.stale{border-left:4px solid var(--accent);background:var(--tag);padding:.5rem .8rem;margin:.5rem 0}

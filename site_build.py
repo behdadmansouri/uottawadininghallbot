@@ -86,6 +86,21 @@ def load_days(data_dir: Path) -> dict:
     return dict(sorted(days.items()))
 
 
+def load_stale(data_dir: Path) -> dict:
+    """{date: date since when it could not be refreshed}, kept by backfill.py."""
+    path = Path(data_dir) / "stale.json"
+    raw = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    return {dt.date.fromisoformat(d): dt.date.fromisoformat(since) for d, since in raw.items()}
+
+
+def stale_note(day: dt.date, stale: dict) -> str:
+    if day not in stale:
+        return ""
+    return (f'<p class="stale">The official page for this day has not loaded since '
+            f'{esc(long_date(stale[day]))}. This is the last copy we got; '
+            f'<a href="{SOURCE_URL}?menu-date={day.isoformat()}">check the official menu</a>.</p>')
+
+
 def ordered_stations(menu: dict) -> list:
     return sorted(menu, key=_station_sort_key)
 
@@ -291,25 +306,25 @@ def day_description(day: dt.date, menu: dict) -> str:
     return f"uOttawa Dining Hall menu for {long_date(day)}{tail}"
 
 
-def build_day_page(day: dt.date, menu: dict, prev_day, next_day) -> str:
+def build_day_page(day: dt.date, menu: dict, prev_day, next_day, stale: dict = {}) -> str:
     root = "../../"
     nav = ['<nav class="daynav">']
     nav.append(f'<a rel="prev" href="../{prev_day.isoformat()}/">← {prev_day:%a %b} {prev_day.day}</a>' if prev_day else "<span></span>")
     nav.append(f'<a rel="next" href="../{next_day.isoformat()}/">{next_day:%a %b} {next_day.day} →</a>' if next_day else "<span></span>")
     nav.append("</nav>")
     nav = "".join(nav)
-    body = f"<h1>{esc(long_date(day))}</h1>\n{nav}\n{render_menu(menu)}\n{nav}"
+    body = f"<h1>{esc(long_date(day))}</h1>\n{stale_note(day, stale)}{nav}\n{render_menu(menu)}\n{nav}"
     return page(root=root, title=f"uOttawa Dining Hall menu, {long_date(day)}",
                 description=day_description(day, menu), path=f"day/{day.isoformat()}/",
                 body=body, jsonld=menu_jsonld(day, menu))
 
 
-def build_index(days: dict, today: dt.date) -> str:
+def build_index(days: dict, today: dt.date, stale: dict = {}) -> str:
     parts = []
     if today in days:
         parts.append(f'<section class="today"><h1>Today: {esc(long_date(today))}</h1>'
                      f'<p class="permalink"><a href="day/{today.isoformat()}/">Permalink</a></p>'
-                     f"{render_menu(days[today], 'today-')}</section>")
+                     f"{stale_note(today, stale)}{render_menu(days[today], 'today-')}</section>")
     else:
         parts.append(f'<section class="today"><h1>{esc(long_date(today))}</h1>'
                      "<p>No menu published for today (closed, holiday, or not posted yet).</p></section>")
@@ -322,7 +337,7 @@ def build_index(days: dict, today: dt.date) -> str:
             parts.append(f'<details class="upcoming"><summary><strong>{esc(long_date(d))}</strong>'
                          f' <span class="muted">{summary}</span></summary>'
                          f'<p class="permalink"><a href="day/{d.isoformat()}/">Permalink</a></p>'
-                         f"{render_menu(days[d], d.isoformat() + '-')}</details>")
+                         f"{stale_note(d, stale)}{render_menu(days[d], d.isoformat() + '-')}</details>")
     later = upcoming[UPCOMING_FULL:]
     if later:
         lis = "".join(f'<li><a href="day/{d.isoformat()}/">{d:%a %b} {d.day}</a></li>' for d in later)
@@ -434,6 +449,7 @@ def write(path: Path, text: str) -> None:
 
 def build(data_dir: Path, out: Path, today: dt.date) -> dict:
     days = load_days(data_dir)
+    stale = load_stale(data_dir)
     out = Path(out)
     if out.exists():
         shutil.rmtree(out)
@@ -441,12 +457,12 @@ def build(data_dir: Path, out: Path, today: dt.date) -> dict:
     for name in ASSETS:
         shutil.copy2(SRC_DIR / name, out / name)
     write(out / ".nojekyll", "")
-    write(out / "index.html", build_index(days, today))
+    write(out / "index.html", build_index(days, today, stale))
     dates = list(days)
     for i, d in enumerate(dates):
         prev_day = dates[i - 1] if i > 0 else None
         next_day = dates[i + 1] if i + 1 < len(dates) else None
-        write(out / "day" / d.isoformat() / "index.html", build_day_page(d, days[d], prev_day, next_day))
+        write(out / "day" / d.isoformat() / "index.html", build_day_page(d, days[d], prev_day, next_day, stale))
     write(out / "archive" / "index.html", build_archive(days))
     write(out / "search" / "index.html", build_search_page())
     write(out / "search.json", json.dumps(build_search_index(days), ensure_ascii=False, separators=(",", ":")))

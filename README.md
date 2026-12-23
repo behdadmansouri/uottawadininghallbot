@@ -12,7 +12,7 @@ Unofficial: not affiliated with the University of Ottawa or its food service. Th
 
 ## How it works
 
-A GitHub Actions cron (`.github/workflows/bot.yml`, 04:17 UTC) fetches the page with `?menu-date=`, parses it (`parser.py`), formats both channels (`formatter.py`) and posts through the Telegram Bot API (`bot.py`). It also saves each day as `site/data/<date>.json`, refreshes the next three weeks (`backfill.py`), and rebuilds the site (`site_build.py`, deployed by `site.yml`). If uOttawa changes the page in a way the parser can't read, the run fails; renamed stations or tags are written to `status.json`.
+A GitHub Actions cron (`.github/workflows/bot.yml`, 04:17 UTC) fetches the page with `?menu-date=`, parses it (`parser.py`), formats both channels (`formatter.py`) and posts through the Telegram Bot API (`bot.py`). It also saves each day as `site/data/<date>.json`, refreshes the next three weeks (`backfill.py`), and rebuilds the site (`site_build.py`, deployed by `site.yml`). A page that won't load is retried, then the site keeps its last copy and says so. `posted.json` lists the day's messages and how many are out, so a rerun continues instead of posting twice (`outbox.py`). If uOttawa changes the page in a way the parser can't read, the run fails; renamed stations or tags are written to `status.json`.
 
 ## Run it locally
 

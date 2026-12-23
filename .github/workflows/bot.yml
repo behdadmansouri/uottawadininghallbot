@@ -28,6 +28,10 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          # The newest commit, not the one this run started from: "Re-run jobs"
+          # must see posted.json as the failed attempt left it.
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -52,26 +56,38 @@ jobs:
           if [ "$CHECK_ONLY" = "true" ]; then args+=(--check); fi
           if [ -n "$DELETE_AFTER" ]; then args+=(--delete-after "$DELETE_AFTER"); fi
           if [ "$FORCE_OVERVIEW" = "true" ]; then args+=(--force-overview); fi
+          if [ -n "$DELETE_AFTER" ] || [ "$CHECK_ONLY" = "true" ]; then
+            python bot.py "${args[@]}"
+            exit
+          fi
+          # posted.json makes a second go safe: it continues, never repeats.
+          for wait in 120 600; do
+            python bot.py "${args[@]}" && exit 0
+            echo "::warning::bot.py failed, trying again in ${wait}s"
+            sleep "$wait"
+          done
           python bot.py "${args[@]}"
 
       - name: Refresh published menus for the next three weeks
-        if: ${{ !inputs.test_delete_after && !inputs.check_only }}
+        if: ${{ !cancelled() && !inputs.test_delete_after && !inputs.check_only }}
         # uOttawa edits future menus, so refetch them daily for the site.
         run: python backfill.py --start "$(date +%F)" --end "$(date -d '+21 days' +%F)" --force
 
       - name: Commit updated item history and site data
-        if: ${{ !inputs.test_delete_after && !inputs.check_only }}
+        if: ${{ !cancelled() && !inputs.test_delete_after && !inputs.check_only }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           mkdir -p site/data
           git add history.json status.json site/data
+          if [ -f posted.json ]; then git add posted.json; fi
           git diff --staged --quiet || git commit -m "Update item history [skip ci]"
           git push
 
   deploy-site:
     needs: run-bot
-    if: ${{ !inputs.test_delete_after && !inputs.check_only }}
+    # Also after a failed run: the site then shows the data it already has.
+    if: ${{ !cancelled() && !inputs.test_delete_after && !inputs.check_only }}
     uses: ./.github/workflows/site.yml
     permissions:
       contents: read

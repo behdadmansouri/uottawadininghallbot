@@ -15,6 +15,9 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+import fetch
+from backfill import mark_stale
+from outbox import Outbox, Refused
 from parser import parse_menu_from_html
 from formatter import format_station_menu, is_blacklisted, STATION_EMOJI, TAG_EMOJI, _station_key
 from history import load_history, save_history, find_special_items
@@ -27,6 +30,7 @@ TARGET_URL = os.getenv("TARGET_URL") or "https://www.uottawa.ca/campus-life/eat-
 HISTORY_FILE = os.getenv("HISTORY_FILE", "history.json")
 STATUS_FILE = Path("status.json")  # read by the owner's daily watcher
 SITE_DATA = Path("site/data")
+OUTBOX_FILE = Path("posted.json")  # what went out today, so a rerun continues
 
 TELEGRAM_MAX_LEN = 4096
 OTTAWA = ZoneInfo("America/Toronto")
@@ -51,11 +55,22 @@ def menu_date(now: datetime.datetime | None = None) -> datetime.date:
 
 
 def fetch_menu(session: requests.Session, day: datetime.date):
-    resp = session.get(TARGET_URL, params={"menu-date": day.isoformat()}, timeout=20)
-    resp.raise_for_status()
+    resp = fetch.get(session, TARGET_URL, {"menu-date": day.isoformat()})
     menu = parse_menu_from_html(resp.text)
     check_page(resp.text, menu, day)
     return menu
+
+
+def fetch_coming_day(session: requests.Session, day: datetime.date) -> dict:
+    """For the overview: a page that won't load falls back to the copy saved
+    on an earlier night, rather than cancelling today's post."""
+    try:
+        return fetch_menu(session, day)
+    except requests.RequestException as e:
+        saved = SITE_DATA / f"{day.isoformat()}.json"
+        print(f"overview: {day} would not load ({e}), "
+              + ("used the copy saved earlier" if saved.exists() else "left out"))
+        return json.loads(saved.read_text(encoding="utf-8")) if saved.exists() else {}
 
 
 class PageChanged(RuntimeError):
@@ -163,7 +178,11 @@ def overview_blocks(menus: list[tuple[datetime.date, dict]], opts: dict, new_by_
 def _api(method: str, payload: dict) -> dict:
     resp = requests.post(f"https://api.telegram.org/bot{BOT_TOKEN}/{method}", json=payload, timeout=20)
     if not resp.ok:  # fail the job loudly instead of a green run with no post
-        raise RuntimeError(f"Telegram {method} {resp.status_code}: {resp.text}")
+        try:
+            retry_after = resp.json().get("parameters", {}).get("retry_after", 0)
+        except ValueError:
+            retry_after = 0
+        raise Refused(method, resp.status_code, resp.text, retry_after)
     return resp.json()["result"]
 
 
@@ -194,6 +213,14 @@ def main(dry_run: bool, day: datetime.date, delete_after: int = 0, force_overvie
     """delete_after > 0 is a test post: sent for real, deleted after that
     many seconds, and history.json / site data left untouched."""
     test = dry_run or delete_after > 0
+    outbox = Outbox(OUTBOX_FILE, _api, {"main": CHANNEL_ID_1, "pro": CHANNEL_ID_2})
+    # Forcing the overview on a finished day is a deliberate second post.
+    if not test and outbox.has_plan(day) and not (force_overview and outbox.finished()):
+        print(f"continuing {day}: {outbox.flush()} message(s) were left")
+        WARNINGS.extend(outbox.state["warnings"])
+        write_status(day)
+        return
+
     session = requests.Session()
     menu = fetch_menu(session, day)
 
@@ -206,7 +233,7 @@ def main(dry_run: bool, day: datetime.date, delete_after: int = 0, force_overvie
     days = overview_days(day)
     if force_overview and not days:
         days = [d for d in overview_days(day - datetime.timedelta(days=day.weekday())) if d >= day]
-    week = [(d, menu if d == day else fetch_menu(session, d)) for d in days]
+    week = [(d, menu if d == day else fetch_coming_day(session, d)) for d in days]
 
     # ✨ in the overview too: replay the coming days against a copy of the
     # history, so a dish counts as new only on its first day back.
@@ -216,12 +243,8 @@ def main(dry_run: bool, day: datetime.date, delete_after: int = 0, force_overvie
         if d > day:
             new_by_day[d] = find_special_items(m, future, d, is_banned=is_blacklisted)
 
-    if not test:
-        save_history(HISTORY_FILE, history)
-        save_site_data([(day, menu)] + week)
-
-    sent: list[tuple[str, int]] = []
-    for chat_id, opts in ((CHANNEL_ID_1, FULL), (CHANNEL_ID_2, PRO)):
+    planned: dict[str, list[str]] = {}
+    for name, opts in (("main", FULL), ("pro", PRO)):
         messages = []
         menus = dict(week)
         for days_of_week in by_week([d for d, _ in week]):
@@ -237,11 +260,23 @@ def main(dry_run: bool, day: datetime.date, delete_after: int = 0, force_overvie
         if text:
             messages += pack(text.split("\n\n"), sep="\n\n")
 
-        for msg in messages:
-            if dry_run:
-                print(f"----- to {'pro' if opts is PRO else 'main'} ({tg_len(msg)} units)\n{msg}")
-            else:
-                sent.append((chat_id, send(chat_id, msg)))
+        planned[name] = messages
+
+    sent: list[tuple[str, int]] = []
+    if dry_run:
+        for name, messages in planned.items():
+            for msg in messages:
+                print(f"----- to {name} ({tg_len(msg)} units)\n{msg}")
+    elif test:
+        for name, messages in planned.items():
+            for msg in messages:
+                sent.append((outbox.chat_ids[name], send(outbox.chat_ids[name], msg)))
+    else:
+        outbox.plan(day, planned, sorted(set(WARNINGS)))
+        save_history(HISTORY_FILE, history)
+        save_site_data([(day, menu)])
+        mark_stale(SITE_DATA, fresh=[day])
+        outbox.flush()
 
     if WARNINGS:
         print("WARNING: page changed, posts still went out:\n" + "\n".join(sorted(set(WARNINGS))))
