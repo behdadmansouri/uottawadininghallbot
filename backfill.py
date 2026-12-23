@@ -16,17 +16,18 @@ from pathlib import Path
 
 import requests
 
+import fetch
 from parser import parse_menu_from_html
 
 MENU_URL = "https://www.uottawa.ca/campus-life/eat-campus/dining-hall/menu"
 USER_AGENT = "uottawa-dining-menu-archive (+https://github.com/behdadmansouri/uottawadininghallbot)"
 DELAY_S = 1.0
-TIMEOUT_S = 20
+GIVE_UP_AFTER = 3  # days failing in a row: the whole site is down, stop asking
+STALE_FILE = "stale.json"
 
 
 def fetch_menu(day: dt.date, session: requests.Session) -> dict:
-    r = session.get(MENU_URL, params={"menu-date": day.isoformat()}, timeout=TIMEOUT_S)
-    r.raise_for_status()
+    r = fetch.get(session, MENU_URL, {"menu-date": day.isoformat()})
     return parse_menu_from_html(r.text)
 
 
@@ -39,6 +40,19 @@ def write_day(menu: dict, day: dt.date, out: Path) -> Path:
     return path
 
 
+def mark_stale(out: Path, stale=(), fresh=(), on: dt.date | None = None) -> None:
+    """Keep out/stale.json: {day: date of the first refresh that failed}. The
+    site shows a note on those days until a refresh works again."""
+    path = out / STALE_FILE
+    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    new = {d: since for d, since in old.items() if d not in {f.isoformat() for f in fresh}}
+    for day in stale:
+        if (out / f"{day.isoformat()}.json").exists():  # nothing saved, nothing to mark
+            new.setdefault(day.isoformat(), (on or dt.date.today()).isoformat())
+    if new != old:
+        path.write_text(json.dumps(new, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--start", required=True, type=dt.date.fromisoformat)
@@ -49,7 +63,8 @@ def main(argv=None) -> int:
 
     session = requests.Session()
     session.headers["User-Agent"] = USER_AGENT
-    written = skipped = failed = 0
+    written = skipped = 0
+    fresh, failed, in_a_row = [], [], 0
     day = args.start
     first = True
     while day <= args.end:
@@ -64,8 +79,16 @@ def main(argv=None) -> int:
             menu = fetch_menu(day, session)
         except requests.RequestException as e:
             print(f"{day} FAILED {e}")
-            failed += 1
+            failed.append(day)
+            in_a_row += 1
+            if in_a_row == GIVE_UP_AFTER:
+                rest = [day + dt.timedelta(days=i) for i in range(1, (args.end - day).days + 1)]
+                failed += rest
+                print(f"{in_a_row} days in a row failed, leaving the other {len(rest)} as they are")
+                break
         else:
+            in_a_row = 0
+            fresh.append(day)
             if any(items for meals in menu.values() for items in meals.values()):
                 write_day(menu, day, args.out)
                 written += 1
@@ -74,8 +97,10 @@ def main(argv=None) -> int:
                 skipped += 1
                 print(f"{day} empty, skipped")
         day += dt.timedelta(days=1)
-    print(f"written={written} empty={skipped} failed={failed}")
-    return 1 if failed else 0
+    print(f"written={written} empty={skipped} failed={len(failed)}")
+    mark_stale(args.out, stale=failed, fresh=fresh)
+    # A page or two missing is normal weather; nothing at all is worth a red run.
+    return 1 if failed and not fresh else 0
 
 
 if __name__ == "__main__":
