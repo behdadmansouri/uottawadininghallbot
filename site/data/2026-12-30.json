@@ -1,0 +1,338 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chicken tarragon breakfast sausage",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Deluxe fruit salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Easy Carve Baked Ham",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "French Toast",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Home fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "Fluffy rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh side garden salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh steamed carrots",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Swedish meatballs",
+    "tags": []
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Build your own poutine",
+    "tags": []
+   },
+   {
+    "name": "Barbecue pulled pork",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Brown gravy",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Cheese curds, white cheddar",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh-cut french fries",
+    "tags": []
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Shredded mozzarella cheese",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Taco ground beef",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Three-bean and vegetable chili",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "Fettuccini primavera with roasted vegetables",
+    "tags": []
+   },
+   {
+    "name": "Fettucini Chicken Alfredo",
+    "tags": []
+   },
+   {
+    "name": "Garlic bread",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Pesto vegetables",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Berbere spice potatoes",
+    "tags": [
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Falafel balls",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Moroccan spiced chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Roasted okra",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tahini sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "*Sushi Bowl",
+    "tags": []
+   },
+   {
+    "name": "Avocado slice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Edamame",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Grilled tofu",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Radish, sliced",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted sweet potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shredded nori (dried seaweed)",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sushi rice",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Couscous",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Diced fresh red onions",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Falafel balls",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hummus",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oven-roasted potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Quinoa tabbouleh salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted Lemon Scented Eggplant",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shredded lettuce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "White pita",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

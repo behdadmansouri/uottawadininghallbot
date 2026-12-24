@@ -1,0 +1,322 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Applewood smoked bacon",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Deluxe fruit salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "French Toast",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Potato puffs",
+    "tags": []
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Turkey cranberry breakfast sausage",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "Bacon",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Deluxe fruit salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Home fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Turkey cranberry breakfast sausage",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Waffles",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Baked sweet potato fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Beer Battered Fish",
+    "tags": []
+   },
+   {
+    "name": "Buttered Peas",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Lemon wedge",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tartar sauce",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Traditional Coleslaw",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "General Tso’s tofu",
+    "tags": [
+     "spicy",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "General tao chicken",
+    "tags": [
+     "dairy-free",
+     "halal",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Sweet and spicy Thai sauce",
+    "tags": [
+     "gluten-free",
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable dumplings",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Vegetable fried rice",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable guy ding",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "BBQ Chicken Pizza (Halal)",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Balsamic grilled vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pepperoni pizza",
+    "tags": []
+   },
+   {
+    "name": "Vegetarian Pizza",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Broccoli salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Mediterranean chopped salad with chickpeas",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted baby carrots with tarragon",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Rotini pasta",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tofu cacciatore",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Chickpea salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Okra and tomato red curry",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Puréed mango chutney",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tofu tikka masala",
+    "tags": [
+     "gluten-free",
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Turmeric scented rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan flatbread",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

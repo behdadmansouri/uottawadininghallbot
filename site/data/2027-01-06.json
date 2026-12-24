@@ -1,0 +1,315 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Buttermilk Pancakes",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Deluxe fruit salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Easy Carve Baked Ham",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Home fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Turkey cranberry breakfast sausage",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "Baked sweet potato fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "European potato salad",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh side garden salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Golden fried onion rings",
+    "tags": []
+   },
+   {
+    "name": "Grilled cheese sandwich",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "P.E.I. mixed vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Gourmet hot dog bar",
+    "tags": []
+   },
+   {
+    "name": "All beef hot dog",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Bean Salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Coleslaw Vinaigrette",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh-cut french fries",
+    "tags": []
+   },
+   {
+    "name": "Hot dog bun",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "House made adobo chili",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Jumbo veggie hot dog",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Real bacon bits",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Shredded Swiss cheese",
+    "tags": []
+   },
+   {
+    "name": "Shredded aged cheddar cheese",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "Basmati rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chana Masala",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chicken vindaloo",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Mini Vegetable Samosas",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Naan Bread with Raita Sauce",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Gingered beef w/ peppers, orange ginger sauce",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Lemon ginger shrimp & bok choy",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Udon noodles with mixed vegetables",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Cumin and parsley roasted potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Moroccan couscous salad",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Quinoa tabbouleh salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable tagine",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Veggie meatballs in tomato sauce with olives",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Risotto",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted seasonal vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Caesar salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Chicken Picatta",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Kale and Parsley Salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "White dinner rolls",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ]
+ }
+}

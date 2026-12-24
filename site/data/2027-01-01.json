@@ -1,0 +1,295 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Deluxe fruit salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "French Toast",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Home fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pork sausage patty",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Turkey, pear and brie breakfast sausage",
+    "tags": [
+     "halal"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "Bearnaise sauce",
+    "tags": []
+   },
+   {
+    "name": "Garlic bread",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Green beans with sauteed mushrooms",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Jumbo shrimp",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Lobster tail",
+    "tags": []
+   },
+   {
+    "name": "Maple Dijon roasted baby red potatoes",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Prime rib of beef au jus",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Wing Night",
+    "tags": []
+   },
+   {
+    "name": "Barbecue chicken wings",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Buffalo wings",
+    "tags": [
+     "dairy-free",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Honey garlic chicken wings",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Savoury herbed potato wedges",
+    "tags": []
+   },
+   {
+    "name": "Veggies with deluxe dip",
+    "tags": [
+     "gluten-free"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "Crispy Marinated Baked Tofu",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Korean pork",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Sautéed bok choy",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable fried rice",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Chicken and Sausage Paella",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "French baguette",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Grilled autumn vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Spanish garden paella",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Garden salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hearts of palm salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Herbed roasted garlic potato wedges",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Mac and no-cheese sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted carrots",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Philly veggie cheese steak sandwich",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Baby greens salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Focaccia bread",
+    "tags": [
+     "halal",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Gluten Free Penne with Lentil Marinara Sauce",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Grilled Broccoli with Roasted Garlic and Chilies",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Spinach delight lasagna",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Caesar salad",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

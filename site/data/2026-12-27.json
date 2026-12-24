@@ -1,0 +1,304 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Buttermilk Pancakes",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Chicken tarragon breakfast sausage",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Deluxe fruit salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Easy Carve Baked Ham",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Potatoes O’Brien",
+    "tags": []
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Blueberry pancakes",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Breakfaste Frittata with Mozzarella",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Chicken tarragon breakfast sausage",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Easy Carve Baked Ham",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Potato puffs",
+    "tags": []
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Chimichurri Sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Focaccia bread",
+    "tags": [
+     "halal",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Grilled salmon",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Herbed roasted potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Steamed broccoli",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "Caribbean Beans and Rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Cornbread",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Jerk Chicken Thighs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Roasted okra",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Brown basmati rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Red curry beef",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Thai basil vegetable stir-fry",
+    "tags": [
+     "gluten-free",
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable rolls",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Asian noodle salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh green onion chiffonade",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Ginger gai lan with Asian trinity stir-fry base",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sticky rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sweet and spicy cauliflower",
+    "tags": [
+     "gluten-free",
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tofu stir-fry with garlic sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Kale and Parsley Salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable rolls",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Buddha Bowl",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Heirloom tomato salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Indian-style chickpea and potato salad",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

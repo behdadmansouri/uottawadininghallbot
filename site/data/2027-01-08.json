@@ -1,0 +1,343 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Deluxe fruit salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Easy Carve Baked Ham",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "French toast (Texas toast)",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Potato puffs",
+    "tags": []
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Turkey, pear and brie breakfast sausage",
+    "tags": [
+     "halal"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "*Build your own burger",
+    "tags": []
+   },
+   {
+    "name": "Beef Burger Patty",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Chipotle mayo",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Cooked breaded chicken burger",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Fresh-cut french fries",
+    "tags": []
+   },
+   {
+    "name": "Horseradish mayo",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Sesame hamburger bun",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shredded lettuce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan burger patty",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Beef lasagna",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Focaccia bread",
+    "tags": [
+     "halal",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sautéed kale with garlic",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tortellini vegetable bake",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "Green Peas",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hot Italian sausage",
+    "tags": [
+     "dairy-free",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Mashed potatoes",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Oktoberfest sausage",
+    "tags": []
+   },
+   {
+    "name": "Sauerkraut",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sautéed mushrooms",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Falafel balls",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hummus",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Labneh with za’atar",
+    "tags": [
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Lamb and Beef Kofta",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Marinated mushroom salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oven-roasted potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Quinoa tabbouleh salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Spiced roasted chickpeas",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "White pita",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Asian sesame kale salad with marinated tofu",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Buddhas delight with tempeh",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chinese Spicy Garlic Eggplant",
+    "tags": [
+     "dairy-free",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Chopped Asian salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fluffy rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Gyoza kimchi dumplings",
+    "tags": [
+     "spicy",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Baby corn salad with water chestnuts",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Kung pao tofu",
+    "tags": [
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pineapple and tofu fried rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Thai sweet chili sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable guy ding",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Vegetable rolls",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chicken tarragon breakfast sausage",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Crepes",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Deluxe fruit salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Home fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pork breakfast sausage",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "*Chicken Wing Bar",
+    "tags": []
+   },
+   {
+    "name": "Barbecue chicken wings",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Buffalo wings",
+    "tags": [
+     "dairy-free",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Crudite Vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Honey garlic chicken wings",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Ranch dressing",
+    "tags": [
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Savoury herbed potato wedges",
+    "tags": []
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Heirloom tomato arugula salad with slivered pears and lemon vinaigrette",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "P.E.I. mixed vegetables",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Potato crusted blue cod fillet",
+    "tags": []
+   },
+   {
+    "name": "Savoury quinoa pilaf",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "General Tso’s tofu",
+    "tags": [
+     "spicy",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "General tao chicken",
+    "tags": [
+     "dairy-free",
+     "halal",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Sweet and spicy Thai sauce",
+    "tags": [
+     "gluten-free",
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable dumplings",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Vegetable fried rice",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable guy ding",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "*Shawarma bar",
+    "tags": []
+   },
+   {
+    "name": "Chicken strips",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Diced fresh red onions",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fajita beef strips",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Falafel balls",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Hot banana pepper rings",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Hummus",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oven-roasted potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pickled turnip",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shawarma garlic sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shawarma rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Shredded lettuce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tahini sauce",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tomato slice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "White pita",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "*Build your own taco bowl",
+    "tags": []
+   },
+   {
+    "name": "Chipotle vegan crumble taco filling",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fluffy rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Plant based chicken tenders",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Refried beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Flatbread pizza with artichoke hearts",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Italian-style bean salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Spinach delight lasagna",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Caesar salad",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

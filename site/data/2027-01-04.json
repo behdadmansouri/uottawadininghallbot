@@ -1,0 +1,313 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chicken tarragon breakfast sausage",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Deluxe fruit salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Easy Carve Baked Ham",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "French toast (Texas toast)",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Home fries",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "Brown gravy",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Carrot and raisin salad",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Garden salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Lentil shepherd’s pie with sweet potato",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Shepherd's pie",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Steamed vegetable medley",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "White dinner rolls",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Alberta roast beef",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Brown gravy",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Garden salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Greek salad",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Horseradish",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Roasted broccoli",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted red potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Sautéed mushrooms",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "BBQ Chicken Pizza",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Caesar Salad",
+    "tags": []
+   },
+   {
+    "name": "Pepperoni pizza",
+    "tags": []
+   },
+   {
+    "name": "Vegetarian pizza",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Citrus-scented couscous",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Mini Vegetable Samosas",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Moroccan chicken tagine",
+    "tags": [
+     "halal"
+    ]
+   },
+   {
+    "name": "Root vegetable stew",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Asian noodle salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chopped Asian salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Congee",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Gyoza kimchi dumplings",
+    "tags": [
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Korean barbecue tofu",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Thai basil vegetable stir-fry",
+    "tags": [
+     "gluten-free",
+     "spicy",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "BBQ jackfruit",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Brown gravy",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Buffalo cauliflower bites",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh-cut french fries",
+    "tags": []
+   },
+   {
+    "name": "Kale Caesar salad with garlic roasted chickpeas",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan mozzarella-style shreds",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ }
+}
