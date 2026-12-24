@@ -1,0 +1,305 @@
+{
+ "The Grill": {
+  "breakfast": [
+   {
+    "name": "Baked beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Chicken tarragon breakfast sausage",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Crepes",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Deluxe fruit salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Fresh cooked eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Maple syrup",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Oatmeal",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Pork sausage patty",
+    "tags": [
+     "dairy-free"
+    ]
+   },
+   {
+    "name": "Scalloped potatoes",
+    "tags": [
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Scrambled Eggs",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "vegetarian"
+    ]
+   }
+  ],
+  "lunch": [
+   {
+    "name": "*Carving station",
+    "tags": []
+   },
+   {
+    "name": "Alberta roast beef",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Brown gravy",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Herbed roasted potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Maui glazed baby carrots",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Kale and Parsley Salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Fall root vegetable beef stew",
+    "tags": [
+     "dairy-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Garden salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Green Beans",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Italian white bread",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Parsley buttered potatoes",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Summer lentil salad",
+    "tags": [
+     "vegetarian"
+    ]
+   }
+  ]
+ },
+ "World Flavours": {
+  "lunch": [
+   {
+    "name": "Basmati Rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Butter chicken",
+    "tags": [
+     "gluten-free",
+     "halal",
+     "spicy"
+    ]
+   },
+   {
+    "name": "Chana masala",
+    "tags": [
+     "spicy",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Mini Vegetable Samosas",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Grilled shrimp",
+    "tags": [
+     "dairy-free",
+     "gluten-free"
+    ]
+   },
+   {
+    "name": "Sesame soy chicken",
+    "tags": [
+     "dairy-free",
+     "gluten-free",
+     "halal"
+    ]
+   },
+   {
+    "name": "Teriyaki Fried Rice",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Thai sweet chili sauce",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegetable rolls",
+    "tags": [
+     "dairy-free",
+     "vegetarian"
+    ]
+   },
+   {
+    "name": "Vegetable stir-fry",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ]
+ },
+ "Pure": {
+  "lunch": [
+   {
+    "name": "Basmati rice",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Collard greens",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Misir Wat",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Tomato and Cucumber Salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Gomen Wat",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   }
+  ],
+  "dinner": [
+   {
+    "name": "Italian rice salad",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Roasted broccoli",
+    "tags": [
+     "gluten-free",
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Buffalo \"Chicken\" Tenders",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan Caesar salad",
+    "tags": [
+     "vegan"
+    ]
+   },
+   {
+    "name": "Vegan cheese flatbread pizza",
+    "tags": [
+     "vegan"
+    ]
+   }
+  ]
+ }
+}

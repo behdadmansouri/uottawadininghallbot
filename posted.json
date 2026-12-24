@@ -1,21 +1,25 @@
 {
- "date": "2026-12-22",
- "run": "",
+ "date": "2026-12-24",
+ "run": "51575195959-1",
  "warnings": [],
  "chats": {
   "main": {
    "last_id": 473,
    "sent": 0,
    "pending": false,
-   "run": "",
-   "messages": []
+   "run": "51575195959-1",
+   "messages": [
+    "Breakfast ☀️\nThe Grill 🍖🍗🍔\nBaked beans 🌾🚫🌱\nChicken tarragon breakfast sausage 🥛🚫☪️\nCrepes 🥕\nDeluxe fruit salad 🌾🚫🌱\nFresh cooked eggs 🥛🚫🌾🚫🥕\nMaple syrup 🌾🚫🌱\nOatmeal 🌱\nPork sausage patty 🥛🚫\nScalloped potatoes 🥕\nScrambled Eggs 🥛🚫🌾🚫🥕\n\n\nLunch 🌞\nThe Grill 🍖🍗🍔\nCarving station:\n  Alberta roast beef 🥛🚫☪️\n  Brown gravy 🌾🚫🌱\n  Herbed roasted potatoes 🌾🚫🌱\n  Maui glazed baby carrots 🌾🚫🌱\n  Vegan Kale and Parsley Salad 🌾🚫🌱\n\nWorld Flavours 🌍🌎🌍\nBasmati Rice 🌾🚫🌱\nButter chicken 🌾🚫☪️🌶️\nChana masala 🌶️🌱\nMini Vegetable Samosas 🌱\n\nPure 🥗🥦🥬\nBasmati rice 🌾🚫🌱\nCollard greens 🌾🚫🌱\nMisir Wat 🌾🚫🌱\nTomato and Cucumber Salad 🌾🚫🌱\nVegan Gomen Wat 🌾🚫🌱\n\n\nDinner 🌚\nThe Grill 🍖🍗🍔\nFall root vegetable beef stew 🥛🚫☪️\nGarden salad 🌾🚫🌱\nGreen Beans 🌾🚫🌱\nItalian white bread 🌱\nParsley buttered potatoes 🌾🚫🌱\nSummer lentil salad 🥕\n\nWorld Flavours 🌍🌎🌍\nGrilled shrimp 🥛🚫🌾🚫\nSesame soy chicken 🥛🚫🌾🚫☪️\nTeriyaki Fried Rice 🌱\nThai sweet chili sauce 🌱\nVegetable rolls 🥛🚫🥕\nVegetable stir-fry 🌾🚫🌱\n\nPure 🥗🥦🥬\nItalian rice salad 🌾🚫🌱\nRoasted broccoli 🌾🚫🌱\nVegan Buffalo \"Chicken\" Tenders 🌱\nVegan Caesar salad 🌱\nVegan cheese flatbread pizza 🌱\n\n✨ New/rare today: Fall root vegetable beef stew, Herbed roasted potatoes, Italian rice salad, Italian white bread, Misir Wat, Parsley buttered potatoes, Sesame soy chicken, Teriyaki Fried Rice, Tomato and Cucumber Salad, Vegan Buffalo \"Chicken\" Tenders, Vegan Gomen Wat"
+   ]
   },
   "pro": {
    "last_id": 410,
    "sent": 0,
    "pending": false,
-   "run": "",
-   "messages": []
+   "run": "51575195959-1",
+   "messages": [
+    "🌞\n🍖🍗🍔 Carving station: <u>Alberta roast beef</u>\n🌍🌎🌍 <i><u>Butter chicken</u></i>\n\n🌚\n🍖🍗🍔 ✨<b><u>Fall root vegetable beef stew</u></b>\n🌍🌎🌍 Grilled shrimp, ✨<b><u>Sesame soy chicken</u></b>"
+   ]
   }
  }
 }
