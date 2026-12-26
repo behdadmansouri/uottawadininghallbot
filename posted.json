@@ -4,8 +4,8 @@
  "warnings": [],
  "chats": {
   "main": {
-   "last_id": 475,
-   "sent": 0,
+   "last_id": 476,
+   "sent": 1,
    "pending": false,
    "run": "51937776413-1",
    "messages": [
@@ -13,8 +13,8 @@
    ]
   },
   "pro": {
-   "last_id": 412,
-   "sent": 0,
+   "last_id": 413,
+   "sent": 1,
    "pending": false,
    "run": "51937776413-1",
    "messages": [
